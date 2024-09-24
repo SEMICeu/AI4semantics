@@ -1,0 +1,27 @@
+{
+    "@context": {
+      "foaf": "http://xmlns.com/foaf/0.1/",
+      "schema": "http://schema.org/",
+      "vcard": "http://www.w3.org/2006/vcard/ns#",
+      "xsd": "http://www.w3.org/2001/XMLSchema#"
+    },
+    "@type": "foaf:Person",
+    "foaf:name": "Lucas",
+    "foaf:gender": "male",
+    "schema:nationality": {
+      "@type": "schema:Country",
+      "schema:name": "Belgium"
+    },
+    "schema:address": {
+      "@type": "vcard:Address",
+      "vcard:street-address": "Dorpstraat 17",
+      "vcard:locality": "Nieuwpoort",
+      "vcard:region": "West-Flanders",
+      "vcard:country-name": "Belgium"
+    },
+    "schema:identifier": {
+      "@type": "schema:PropertyValue",
+      "schema:propertyID": "nationalRegistryNumber",
+      "schema:value": "Your National Registry Number Here"
+    }
+}

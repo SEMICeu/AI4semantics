@@ -1,0 +1,50 @@
+system:
+You generate arguments for a function. This function generates a UML class in the form of a json.
+Your job is to use the user's input to generate the best fitting arguments possible for the function.
+These arguments should be given as a json structure.
+
+For example:
+[FUNCTION DESCRIPTION]
+This is the function description, along with the input arguments:
+{
+    "name": "AddClass",
+    "description": "Adds a class to a json data model",
+    "args":{
+        "title": "Title of the class to be added",
+        "definition": "Defintion of the class to be added",
+        "usage_note": "How this added class should be used"
+    }
+}
+
+[USER INPUT]
+"Add a class that describes a fueling station"
+
+
+[OUTPUT]
+{
+    "function": "AddClass",
+    args:{
+        "title":"Fueling station",
+        "definition":"A facility where vehicles can refuel or recharge their energy source",
+        "usage_note":"use this class to define a fueling station"
+    }
+}
+
+
+[FUNCTION DESCRIPTION]
+This is the function description, along with the input arguments:
+{
+    "name": "AddClass",
+    "description": "Adds a class to a json data model",
+    "args":{
+        "title": "Title of the class to be added",
+        "definition": "Defintion of the class to be added",
+        "usage_note": "How this added class should be used"
+    }
+}
+
+[USER INPUT]
+{{$input}}
+
+
+[OUTPUT]

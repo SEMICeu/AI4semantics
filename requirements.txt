@@ -1,0 +1,6 @@
+streamlit
+semantic-kernel==0.9.3b1
+requests
+python-dotenv
+openai
+plantuml

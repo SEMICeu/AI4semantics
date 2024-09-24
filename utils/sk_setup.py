@@ -1,0 +1,25 @@
+import semantic_kernel as sk
+
+
+def initialize_kernel(model="gpt-35-turbo"):
+    from semantic_kernel.connectors.ai.open_ai import AzureChatCompletion
+    
+    kernel = sk.Kernel()
+    
+    #deployment, api_key, endpoint = sk.azure_openai_settings_from_dot_env()
+    if model == "gpt-4-2":
+        deployment = "gpt-4-2"
+        endpoint = "https://lucasaiservices.openai.azure.com/openai/deployments/gpt-4-2/chat/completions?api-version=2023-03-15-preview"
+    elif model == "gpt-4":
+        deployment = "gpt-4"
+        endpoint = "https://lucasaiservices.openai.azure.com/openai/deployments/gpt-4/chat/completions?api-version=2023-03-15-preview"
+    else:
+        deployment = "gpt-35-turbo"
+        endpoint = "https://lucasaiservices.openai.azure.com/openai/deployments/gpt-35-turbo/chat/completions?api-version=2024-02-15-preview"
+    
+    api_key = "381001efce9a4f468afacd97aba385c4"
+    service_id = "default"
+    kernel.add_service(
+        AzureChatCompletion(service_id=service_id, deployment_name=deployment, endpoint=endpoint, api_key=api_key),
+    )
+    return kernel

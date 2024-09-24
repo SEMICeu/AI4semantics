@@ -1,0 +1,1859 @@
+{
+    "elements": [
+        {
+            "name": "model",
+            "ID": "EAPK_C01B4F0F_6C80_4320_8586_E6681488CB99",
+            "type": "uml:Package",
+            "package": "EAPK_301EBB38_6EDE_45fc_B083_98D904BC9D05",
+            "tags": [
+                {
+                    "name": "gmlProfileSchema",
+                    "value": "#NOTES#Description: URL of the schema location of a GML profile (optional)\n"
+                },
+                {
+                    "name": "targetNamespace",
+                    "value": "FIXME#NOTES#Default: FIXME\nDescription: Target XML namespace of the application schema\n"
+                },
+                {
+                    "name": "version",
+                    "value": "FIXME#NOTES#Default: FIXME\nDescription: Current version of the application schema\n"
+                },
+                {
+                    "name": "xmlns",
+                    "value": "FIXME#NOTES#Default: FIXME\nDescription: Namespace prefix to be used as short form of the target namespace\n"
+                },
+                {
+                    "name": "xsdDocument",
+                    "value": "FIXME#NOTES#Default: FIXME\nDescription: Name of an XML Schema document to create representing the content of this package\n"
+                },
+                {
+                    "name": "xsdEncodingRule",
+                    "value": "iso19136_2007_INSPIRE_Extensions#NOTES#Values: iso19136_2007 | iso19139_2007 | iso19136_2007_INSPIRE_Extensions\nDefault: iso19136_2007_INSPIRE_Extensions\nDescription: XML Schema encoding rule to apply\n"
+                }
+            ]
+        },
+        {
+            "name": "FRBR",
+            "ID": "EAPK_920AF9C5_5E38_44bf_8F9B_37EE5F14DE38",
+            "type": "uml:Package",
+            "package": "EAPK_C01B4F0F_6C80_4320_8586_E6681488CB99",
+            "tags": []
+        },
+        {
+            "name": "Informatieobject",
+            "ID": "EAID_45B2601C_7507_4ad0_82D7_398263C7E096",
+            "type": "uml:Class",
+            "package": "EAPK_920AF9C5_5E38_44bf_8F9B_37EE5F14DE38",
+            "tags": [
+                {
+                    "name": "definition-nl",
+                    "value": "Een op zichzelf staand geheel van gegevens met een eigen identiteit"
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Informatie object"
+                }
+            ],
+            "attributes": [
+                {
+                    "name": "inhoud",
+                    "type": "String",
+                    "definition": "De inhoud van het object"
+                },
+                {
+                    "name": "titel",
+                    "type": "TaalString",
+                    "definition": "De titel van het object"
+                }
+            ]
+        },
+        {
+            "name": "MensgemaaktDing",
+            "ID": "EAID_34A0432C_41CF_4e9f_83D4_F9432CCD3F66",
+            "type": "uml:Class",
+            "package": "EAPK_920AF9C5_5E38_44bf_8F9B_37EE5F14DE38",
+            "tags": []
+        },
+        {
+            "name": "PublicatieEvent",
+            "ID": "EAID_88716C1D_A44A_4284_B3C7_812E5B8CCDFA",
+            "type": "uml:Class",
+            "package": "EAPK_920AF9C5_5E38_44bf_8F9B_37EE5F14DE38",
+            "tags": [
+                {
+                    "name": "definition-nl",
+                    "value": "Het publiceren van een bepaalde communicatie"
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Publicatie event"
+                },
+                {
+                    "name": "usageNote-nl",
+                    "value": "Verwijst naar het moment dat een publicatie effectief tevoorschijn komt"
+                }
+            ],
+            "attributes": [
+                {
+                    "name": "^plaats",
+                    "type": "Locatie",
+                    "definition": "Een locatie"
+                },
+                {
+                    "name": "^tijd",
+                    "type": "Periode",
+                    "definition": "Een bepaalde tijdspanne"
+                },
+                {
+                    "name": "^uitgevoerdDoor",
+                    "type": "Agent",
+                    "definition": "De uitvoerder van de publicatie"
+                },
+                {
+                    "name": "eindproduct",
+                    "type": "MensgemaaktDing"
+                },
+                {
+                    "name": "kost",
+                    "type": "Kost"
+                },
+                {
+                    "name": "marketing",
+                    "type": "Marketing"
+                },
+                {
+                    "name": "status",
+                    "type": "StatusType",
+                    "definition": "De huidige status van het event"
+                },
+                {
+                    "name": "tool",
+                    "type": "PublicatieTool",
+                    "definition": "De tool die gebruikt wordt om de advertentie te maken"
+                }
+            ]
+        },
+        {
+            "name": "PublicatieExpressie",
+            "ID": "EAID_D3A73D62_72FB_4190_88F0_CB12D96B60E2",
+            "type": "uml:Class",
+            "package": "EAPK_920AF9C5_5E38_44bf_8F9B_37EE5F14DE38",
+            "tags": [
+                {
+                    "name": "definition-nl",
+                    "value": "De creatie van een bepaalde communicatie"
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Publicatie expressie"
+                }
+            ]
+        },
+        {
+            "name": "ZelfstandigeExpressie",
+            "ID": "EAID_BFA1C176_D7CE_4883_A101_E9A007815D34",
+            "type": "uml:Class",
+            "package": "EAPK_920AF9C5_5E38_44bf_8F9B_37EE5F14DE38",
+            "tags": [
+                {
+                    "name": "definition-nl",
+                    "value": "De manifestatie van een expressie"
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Zelfstandige expressie"
+                }
+            ]
+        },
+        {
+            "name": "OSLO-Organisatie-Basis",
+            "ID": "EAPK_1CD0475F_CDD5_4c5a_A278_67789EBCF918",
+            "type": "uml:Package",
+            "package": "EAPK_C01B4F0F_6C80_4320_8586_E6681488CB99",
+            "tags": []
+        },
+        {
+            "name": "FormeleOrganisatie",
+            "ID": "EAID_FE66D1CA_89B3_448b_9988_7786A948C92B",
+            "type": "uml:Class",
+            "package": "EAPK_1CD0475F_CDD5_4c5a_A278_67789EBCF918",
+            "tags": [
+                {
+                    "name": "ap-definition-nl",
+                    "value": "Een erkende organisatie,erkend in brede zin of  meer specifiek in juridische zin met bijbehorende rechten en plichten.#NOTES# "
+                },
+                {
+                    "name": "ap-usageNote-nl",
+                    "value": "Bvb een bedrijf,een vzw,een overheidsorgaan,een kerkgemeenschap.#NOTES# "
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Formele Organisatie"
+                },
+                {
+                    "name": "uri",
+                    "value": "http://www.w3.org/ns/org#FormalOrganization"
+                }
+            ],
+            "attributes": [
+                {
+                    "name": "/bankrekeningnummer",
+                    "type": "GetypeerdeString",
+                    "definition": "Een code die is toegekend aan een rekeninghouder bij een bankinstelling."
+                }
+            ]
+        },
+        {
+            "name": "GeregistreerdeOrganisatie",
+            "ID": "EAID_ED99AD20_4DD4_4583_8A78_B19AD7E95572",
+            "type": "uml:Class",
+            "package": "EAPK_1CD0475F_CDD5_4c5a_A278_67789EBCF918",
+            "tags": [
+                {
+                    "name": "ap-definition-nl",
+                    "value": "Organisatie met een juridisch statuut vastgelegd door registratie. Vergelijk met een formele organisatie waarbij dit statuut ook op een andere manier verkregen kan zijn.#NOTES# "
+                },
+                {
+                    "name": "ap-usageNote-nl",
+                    "value": "In Belgi\u00eb moeten oa volgende organisaties zich registreren: vennootschap (nv,bvba etc),eenmanszaak,overheidsorgaan,stichting\u2026 Bij registratie krijgt de organisatie een ondernemingsnummer en worden zijn gegevens ingevoerd in de KBO.#NOTES# "
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Geregistreerde Organisatie"
+                },
+                {
+                    "name": "uri",
+                    "value": "http://www.w3.org/ns/regorg#RegisteredOrganization"
+                }
+            ],
+            "attributes": [
+                {
+                    "name": "rechtspersoonlijkheid",
+                    "type": "Rechtspersoonlijkheidtype",
+                    "definition": "Geeft aan of de rechtspersoonlijkheid van de Geregistreerde Organisatie deze is van een natuurlijk persoon of van een rechtspersoon."
+                },
+                {
+                    "name": "rechtstoestand",
+                    "type": "Rechtstoestandtype",
+                    "definition": "Status van de Geregistreerde Organisatie."
+                },
+                {
+                    "name": "rechtsvorm",
+                    "type": "Rechtsvormtype",
+                    "definition": "Juridisch statuut van de Geregistreerde Organisatie."
+                },
+                {
+                    "name": "registratie",
+                    "type": "Identificator"
+                },
+                {
+                    "name": "wettelijkeNaam",
+                    "type": "TaalString"
+                }
+            ]
+        },
+        {
+            "name": "Organisatie",
+            "ID": "EAID_4ACCBF47_D00D_4b86_B933_FFFAC3C4F7C6",
+            "type": "uml:Class",
+            "package": "EAPK_1CD0475F_CDD5_4c5a_A278_67789EBCF918",
+            "tags": [
+                {
+                    "name": "ap-definition-nl",
+                    "value": "NOTE#NOTES#Een aantal mensen georganiseerd in een gemeenschap of andere sociale, commerci\u00eble of politieke structuur. De groep heeft een gemeenschappelijk doel of bestaansreden die de individuele leden ervan overstijgt en kan handelen als agent. Een organisatie heeft dikwijls een hi\u00ebrarchische structuur."
+                },
+                {
+                    "name": "ap-usageNote-nl",
+                    "value": "#NOTES# "
+                },
+                {
+                    "name": "definition-nl",
+                    "value": "Een organisatie is een doelgerichte samenbundeling van kennis, vaardigheden en kracht tussen enkele (meestal drie of meer) personen die primair middelen en activiteiten aanwendt om te voorzien in de behoefte aan producten en/of diensten in haar omgeving"
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Organisatie"
+                },
+                {
+                    "name": "uri",
+                    "value": "http://www.w3.org/ns/org#Organization"
+                }
+            ],
+            "attributes": [
+                {
+                    "name": "activiteit",
+                    "type": "OrganisatieActiviteit"
+                },
+                {
+                    "name": "alternatieveNaam",
+                    "type": "TaalString"
+                },
+                {
+                    "name": "beschrijving",
+                    "type": "TaalString"
+                },
+                {
+                    "name": "classificatie",
+                    "type": "OrganisatieClassificatie"
+                },
+                {
+                    "name": "contactinfo",
+                    "type": "ContactInfo"
+                },
+                {
+                    "name": "doel",
+                    "type": "TaalString"
+                },
+                {
+                    "name": "homepage",
+                    "type": "String"
+                },
+                {
+                    "name": "logo",
+                    "type": null
+                },
+                {
+                    "name": "status",
+                    "type": "OrganisatieStatus"
+                },
+                {
+                    "name": "type",
+                    "type": "OrganisatieType"
+                },
+                {
+                    "name": "voorkeursnaam",
+                    "type": "TaalString",
+                    "definition": "Naam waarmee de organisatie bij voorkeur wordt aangeduid. "
+                }
+            ]
+        },
+        {
+            "name": "Organisatie - Copy",
+            "ID": "EAID_DA62856D_B97B_47ca_8C66_B37254472277",
+            "type": "uml:Class",
+            "package": "EAPK_1CD0475F_CDD5_4c5a_A278_67789EBCF918",
+            "tags": [
+                {
+                    "name": "ap-definition-nl",
+                    "value": "NOTE#NOTES#Een aantal mensen georganiseerd in een gemeenschap of andere sociale, commerci\u00eble of politieke structuur. De groep heeft een gemeenschappelijk doel of bestaansreden die de individuele leden ervan overstijgt en kan handelen als agent. Een organisatie heeft dikwijls een hi\u00ebrarchische structuur."
+                },
+                {
+                    "name": "ap-label-nl",
+                    "value": "Organisatie"
+                },
+                {
+                    "name": "definition-nl",
+                    "value": "NOTE#NOTES#Een aantal mensen georganiseerd in een gemeenschap of andere sociale, commerci\u00eble of politieke structuur. De groep heeft een gemeenschappelijk doel of bestaansreden die de individuele leden ervan overstijgt en kan handelen als agent. Een organisatie heeft dikwijls een hi\u00ebrarchische structuur."
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Organisatie"
+                },
+                {
+                    "name": "uri",
+                    "value": "http://www.w3.org/ns/org#Organization"
+                }
+            ],
+            "attributes": [
+                {
+                    "name": "alternatieveNaam",
+                    "type": "TaalString",
+                    "definition": "Andere naam waaronder de organisatie bekend is. "
+                },
+                {
+                    "name": "beschrijving",
+                    "type": "TaalString",
+                    "definition": "Beschrijving van de organisatie. "
+                },
+                {
+                    "name": "contactinfo",
+                    "type": "ContactInfo",
+                    "definition": "Informatie zoals email, telefoon... die toelaat de Organisatie te contacteren. "
+                }
+            ]
+        },
+        {
+            "name": "PubliekeOrganisatie",
+            "ID": "EAID_EE2955AC_4702_48ab_A672_F8020377A11C",
+            "type": "uml:Class",
+            "package": "EAPK_1CD0475F_CDD5_4c5a_A278_67789EBCF918",
+            "tags": [
+                {
+                    "name": "ap-definition-nl",
+                    "value": "Een Organisatie die volgens een wettelijk kader behoort tot de publieke sector,ongeacht het bestuursniveau waarop dat kader van kracht is.#NOTES# "
+                },
+                {
+                    "name": "ap-usageNote-nl",
+                    "value": "NOTE#NOTES#De overheids- en semioverheidsorganisaties die tot men zo tot de publieke sector kan rekenen worden in Europese richtlijn 2003/98/EG \"openbaar lichaam\" genoemd en gedefinieerd als: \"de staat, zijn territoriale lichamen, publiekrechtelijke instellingen, en verenigingen gevormd door een of meer van deze lichamen of een of meer van deze publiekrechtelijke instellingen\". En onder een publiekrechtelijke instelling verstaat men \" iedere instelling die a) is opgericht met het specifieke doel te voorzien in behoeften van algemeen belang die niet van industri\u00eble of commerci\u00eble aard zijn, en b) rechtspersoonlijkheid heeft, en c) waarvan hetzij de activiteiten in hoofdzaak door de staat of zijn territoriale lichamen of andere publiekrechtelijke instellingen worden gefinancierd, hetzij het beheer is onderworpen aan toezicht door deze laatste, hetzij de leden van het bestuursorgaan, het leidinggevend orgaan of het toezichthoudend orgaan voor meer dan de helft door de staat, zijn territoriale lichamen of andere publiekrechtelijke instellingen zijn aangewezen.\"."
+                },
+                {
+                    "name": "definition-nl",
+                    "value": "Een overheid, een parastatale, of een organisatie die publieke diensten aanbiedt die door een overheid worden verzorgd, uitbesteed of gesubsidieerd"
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Publieke Organisatie"
+                },
+                {
+                    "name": "uri",
+                    "value": "http://data.europa.eu/m8g/PublicOrganisation"
+                }
+            ],
+            "attributes": [
+                {
+                    "name": "werkingsgebied",
+                    "type": "Plaats"
+                }
+            ]
+        },
+        {
+            "name": "PubliekeOrganisatie",
+            "ID": "EAID_EE2955AC_4702_48ab_A672_F8020377A11C",
+            "type": "uml:Class",
+            "package": "EAPK_1CD0475F_CDD5_4c5a_A278_67789EBCF918",
+            "tags": [
+                {
+                    "name": "ap-definition-nl",
+                    "value": "Een Organisatie die volgens een wettelijk kader behoort tot de publieke sector,ongeacht het bestuursniveau waarop dat kader van kracht is.#NOTES# "
+                },
+                {
+                    "name": "ap-usageNote-nl",
+                    "value": "NOTE#NOTES#De overheids- en semioverheidsorganisaties die tot men zo tot de publieke sector kan rekenen worden in Europese richtlijn 2003/98/EG \"openbaar lichaam\" genoemd en gedefinieerd als: \"de staat, zijn territoriale lichamen, publiekrechtelijke instellingen, en verenigingen gevormd door een of meer van deze lichamen of een of meer van deze publiekrechtelijke instellingen\". En onder een publiekrechtelijke instelling verstaat men \" iedere instelling die a) is opgericht met het specifieke doel te voorzien in behoeften van algemeen belang die niet van industri\u00eble of commerci\u00eble aard zijn, en b) rechtspersoonlijkheid heeft, en c) waarvan hetzij de activiteiten in hoofdzaak door de staat of zijn territoriale lichamen of andere publiekrechtelijke instellingen worden gefinancierd, hetzij het beheer is onderworpen aan toezicht door deze laatste, hetzij de leden van het bestuursorgaan, het leidinggevend orgaan of het toezichthoudend orgaan voor meer dan de helft door de staat, zijn territoriale lichamen of andere publiekrechtelijke instellingen zijn aangewezen.\"."
+                },
+                {
+                    "name": "definition-nl",
+                    "value": "Een overheid, een parastatale, of een organisatie die publieke diensten aanbiedt die door een overheid worden verzorgd, uitbesteed of gesubsidieerd"
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Publieke Organisatie"
+                },
+                {
+                    "name": "uri",
+                    "value": "http://data.europa.eu/m8g/PublicOrganisation"
+                }
+            ],
+            "attributes": [
+                {
+                    "name": "werkingsgebied",
+                    "type": "Plaats"
+                }
+            ]
+        },
+        {
+            "name": "PubliekeOrganisatie",
+            "ID": "EAID_EE2955AC_4702_48ab_A672_F8020377A11C",
+            "type": "uml:Class",
+            "package": "EAPK_1CD0475F_CDD5_4c5a_A278_67789EBCF918",
+            "tags": [
+                {
+                    "name": "ap-definition-nl",
+                    "value": "Een Organisatie die volgens een wettelijk kader behoort tot de publieke sector,ongeacht het bestuursniveau waarop dat kader van kracht is.#NOTES# "
+                },
+                {
+                    "name": "ap-usageNote-nl",
+                    "value": "NOTE#NOTES#De overheids- en semioverheidsorganisaties die tot men zo tot de publieke sector kan rekenen worden in Europese richtlijn 2003/98/EG \"openbaar lichaam\" genoemd en gedefinieerd als: \"de staat, zijn territoriale lichamen, publiekrechtelijke instellingen, en verenigingen gevormd door een of meer van deze lichamen of een of meer van deze publiekrechtelijke instellingen\". En onder een publiekrechtelijke instelling verstaat men \" iedere instelling die a) is opgericht met het specifieke doel te voorzien in behoeften van algemeen belang die niet van industri\u00eble of commerci\u00eble aard zijn, en b) rechtspersoonlijkheid heeft, en c) waarvan hetzij de activiteiten in hoofdzaak door de staat of zijn territoriale lichamen of andere publiekrechtelijke instellingen worden gefinancierd, hetzij het beheer is onderworpen aan toezicht door deze laatste, hetzij de leden van het bestuursorgaan, het leidinggevend orgaan of het toezichthoudend orgaan voor meer dan de helft door de staat, zijn territoriale lichamen of andere publiekrechtelijke instellingen zijn aangewezen.\"."
+                },
+                {
+                    "name": "definition-nl",
+                    "value": "Een overheid, een parastatale, of een organisatie die publieke diensten aanbiedt die door een overheid worden verzorgd, uitbesteed of gesubsidieerd"
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Publieke Organisatie"
+                },
+                {
+                    "name": "uri",
+                    "value": "http://data.europa.eu/m8g/PublicOrganisation"
+                }
+            ],
+            "attributes": [
+                {
+                    "name": "werkingsgebied",
+                    "type": "Plaats"
+                }
+            ]
+        },
+        {
+            "name": "PubliekeOrganisatie",
+            "ID": "EAID_EE2955AC_4702_48ab_A672_F8020377A11C",
+            "type": "uml:Class",
+            "package": "EAPK_1CD0475F_CDD5_4c5a_A278_67789EBCF918",
+            "tags": [
+                {
+                    "name": "ap-definition-nl",
+                    "value": "Een Organisatie die volgens een wettelijk kader behoort tot de publieke sector,ongeacht het bestuursniveau waarop dat kader van kracht is.#NOTES# "
+                },
+                {
+                    "name": "ap-usageNote-nl",
+                    "value": "NOTE#NOTES#De overheids- en semioverheidsorganisaties die tot men zo tot de publieke sector kan rekenen worden in Europese richtlijn 2003/98/EG \"openbaar lichaam\" genoemd en gedefinieerd als: \"de staat, zijn territoriale lichamen, publiekrechtelijke instellingen, en verenigingen gevormd door een of meer van deze lichamen of een of meer van deze publiekrechtelijke instellingen\". En onder een publiekrechtelijke instelling verstaat men \" iedere instelling die a) is opgericht met het specifieke doel te voorzien in behoeften van algemeen belang die niet van industri\u00eble of commerci\u00eble aard zijn, en b) rechtspersoonlijkheid heeft, en c) waarvan hetzij de activiteiten in hoofdzaak door de staat of zijn territoriale lichamen of andere publiekrechtelijke instellingen worden gefinancierd, hetzij het beheer is onderworpen aan toezicht door deze laatste, hetzij de leden van het bestuursorgaan, het leidinggevend orgaan of het toezichthoudend orgaan voor meer dan de helft door de staat, zijn territoriale lichamen of andere publiekrechtelijke instellingen zijn aangewezen.\"."
+                },
+                {
+                    "name": "definition-nl",
+                    "value": "Een overheid, een parastatale, of een organisatie die publieke diensten aanbiedt die door een overheid worden verzorgd, uitbesteed of gesubsidieerd"
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Publieke Organisatie"
+                },
+                {
+                    "name": "uri",
+                    "value": "http://data.europa.eu/m8g/PublicOrganisation"
+                }
+            ],
+            "attributes": [
+                {
+                    "name": "werkingsgebied",
+                    "type": "Plaats"
+                }
+            ]
+        },
+        {
+            "name": "PubliekeOrganisatie",
+            "ID": "EAID_EE2955AC_4702_48ab_A672_F8020377A11C",
+            "type": "uml:Class",
+            "package": "EAPK_1CD0475F_CDD5_4c5a_A278_67789EBCF918",
+            "tags": [
+                {
+                    "name": "ap-definition-nl",
+                    "value": "Een Organisatie die volgens een wettelijk kader behoort tot de publieke sector,ongeacht het bestuursniveau waarop dat kader van kracht is.#NOTES# "
+                },
+                {
+                    "name": "ap-usageNote-nl",
+                    "value": "NOTE#NOTES#De overheids- en semioverheidsorganisaties die tot men zo tot de publieke sector kan rekenen worden in Europese richtlijn 2003/98/EG \"openbaar lichaam\" genoemd en gedefinieerd als: \"de staat, zijn territoriale lichamen, publiekrechtelijke instellingen, en verenigingen gevormd door een of meer van deze lichamen of een of meer van deze publiekrechtelijke instellingen\". En onder een publiekrechtelijke instelling verstaat men \" iedere instelling die a) is opgericht met het specifieke doel te voorzien in behoeften van algemeen belang die niet van industri\u00eble of commerci\u00eble aard zijn, en b) rechtspersoonlijkheid heeft, en c) waarvan hetzij de activiteiten in hoofdzaak door de staat of zijn territoriale lichamen of andere publiekrechtelijke instellingen worden gefinancierd, hetzij het beheer is onderworpen aan toezicht door deze laatste, hetzij de leden van het bestuursorgaan, het leidinggevend orgaan of het toezichthoudend orgaan voor meer dan de helft door de staat, zijn territoriale lichamen of andere publiekrechtelijke instellingen zijn aangewezen.\"."
+                },
+                {
+                    "name": "definition-nl",
+                    "value": "Een overheid, een parastatale, of een organisatie die publieke diensten aanbiedt die door een overheid worden verzorgd, uitbesteed of gesubsidieerd"
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Publieke Organisatie"
+                },
+                {
+                    "name": "uri",
+                    "value": "http://data.europa.eu/m8g/PublicOrganisation"
+                }
+            ],
+            "attributes": [
+                {
+                    "name": "werkingsgebied",
+                    "type": "Plaats"
+                }
+            ]
+        },
+        {
+            "name": "PubliekeOrganisatie",
+            "ID": "EAID_EE2955AC_4702_48ab_A672_F8020377A11C",
+            "type": "uml:Class",
+            "package": "EAPK_1CD0475F_CDD5_4c5a_A278_67789EBCF918",
+            "tags": [
+                {
+                    "name": "ap-definition-nl",
+                    "value": "Een Organisatie die volgens een wettelijk kader behoort tot de publieke sector,ongeacht het bestuursniveau waarop dat kader van kracht is.#NOTES# "
+                },
+                {
+                    "name": "ap-usageNote-nl",
+                    "value": "NOTE#NOTES#De overheids- en semioverheidsorganisaties die tot men zo tot de publieke sector kan rekenen worden in Europese richtlijn 2003/98/EG \"openbaar lichaam\" genoemd en gedefinieerd als: \"de staat, zijn territoriale lichamen, publiekrechtelijke instellingen, en verenigingen gevormd door een of meer van deze lichamen of een of meer van deze publiekrechtelijke instellingen\". En onder een publiekrechtelijke instelling verstaat men \" iedere instelling die a) is opgericht met het specifieke doel te voorzien in behoeften van algemeen belang die niet van industri\u00eble of commerci\u00eble aard zijn, en b) rechtspersoonlijkheid heeft, en c) waarvan hetzij de activiteiten in hoofdzaak door de staat of zijn territoriale lichamen of andere publiekrechtelijke instellingen worden gefinancierd, hetzij het beheer is onderworpen aan toezicht door deze laatste, hetzij de leden van het bestuursorgaan, het leidinggevend orgaan of het toezichthoudend orgaan voor meer dan de helft door de staat, zijn territoriale lichamen of andere publiekrechtelijke instellingen zijn aangewezen.\"."
+                },
+                {
+                    "name": "definition-nl",
+                    "value": "Een overheid, een parastatale, of een organisatie die publieke diensten aanbiedt die door een overheid worden verzorgd, uitbesteed of gesubsidieerd"
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Publieke Organisatie"
+                },
+                {
+                    "name": "uri",
+                    "value": "http://data.europa.eu/m8g/PublicOrganisation"
+                }
+            ],
+            "attributes": [
+                {
+                    "name": "werkingsgebied",
+                    "type": "Plaats"
+                }
+            ]
+        },
+        {
+            "name": "PubliekeOrganisatie",
+            "ID": "EAID_EE2955AC_4702_48ab_A672_F8020377A11C",
+            "type": "uml:Class",
+            "package": "EAPK_1CD0475F_CDD5_4c5a_A278_67789EBCF918",
+            "tags": [
+                {
+                    "name": "ap-definition-nl",
+                    "value": "Een Organisatie die volgens een wettelijk kader behoort tot de publieke sector,ongeacht het bestuursniveau waarop dat kader van kracht is.#NOTES# "
+                },
+                {
+                    "name": "ap-usageNote-nl",
+                    "value": "NOTE#NOTES#De overheids- en semioverheidsorganisaties die tot men zo tot de publieke sector kan rekenen worden in Europese richtlijn 2003/98/EG \"openbaar lichaam\" genoemd en gedefinieerd als: \"de staat, zijn territoriale lichamen, publiekrechtelijke instellingen, en verenigingen gevormd door een of meer van deze lichamen of een of meer van deze publiekrechtelijke instellingen\". En onder een publiekrechtelijke instelling verstaat men \" iedere instelling die a) is opgericht met het specifieke doel te voorzien in behoeften van algemeen belang die niet van industri\u00eble of commerci\u00eble aard zijn, en b) rechtspersoonlijkheid heeft, en c) waarvan hetzij de activiteiten in hoofdzaak door de staat of zijn territoriale lichamen of andere publiekrechtelijke instellingen worden gefinancierd, hetzij het beheer is onderworpen aan toezicht door deze laatste, hetzij de leden van het bestuursorgaan, het leidinggevend orgaan of het toezichthoudend orgaan voor meer dan de helft door de staat, zijn territoriale lichamen of andere publiekrechtelijke instellingen zijn aangewezen.\"."
+                },
+                {
+                    "name": "definition-nl",
+                    "value": "Een overheid, een parastatale, of een organisatie die publieke diensten aanbiedt die door een overheid worden verzorgd, uitbesteed of gesubsidieerd"
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Publieke Organisatie"
+                },
+                {
+                    "name": "uri",
+                    "value": "http://data.europa.eu/m8g/PublicOrganisation"
+                }
+            ],
+            "attributes": [
+                {
+                    "name": "werkingsgebied",
+                    "type": "Plaats"
+                }
+            ]
+        },
+        {
+            "name": "PubliekeOrganisatie",
+            "ID": "EAID_EE2955AC_4702_48ab_A672_F8020377A11C",
+            "type": "uml:Class",
+            "package": "EAPK_1CD0475F_CDD5_4c5a_A278_67789EBCF918",
+            "tags": [
+                {
+                    "name": "ap-definition-nl",
+                    "value": "Een Organisatie die volgens een wettelijk kader behoort tot de publieke sector,ongeacht het bestuursniveau waarop dat kader van kracht is.#NOTES# "
+                },
+                {
+                    "name": "ap-usageNote-nl",
+                    "value": "NOTE#NOTES#De overheids- en semioverheidsorganisaties die tot men zo tot de publieke sector kan rekenen worden in Europese richtlijn 2003/98/EG \"openbaar lichaam\" genoemd en gedefinieerd als: \"de staat, zijn territoriale lichamen, publiekrechtelijke instellingen, en verenigingen gevormd door een of meer van deze lichamen of een of meer van deze publiekrechtelijke instellingen\". En onder een publiekrechtelijke instelling verstaat men \" iedere instelling die a) is opgericht met het specifieke doel te voorzien in behoeften van algemeen belang die niet van industri\u00eble of commerci\u00eble aard zijn, en b) rechtspersoonlijkheid heeft, en c) waarvan hetzij de activiteiten in hoofdzaak door de staat of zijn territoriale lichamen of andere publiekrechtelijke instellingen worden gefinancierd, hetzij het beheer is onderworpen aan toezicht door deze laatste, hetzij de leden van het bestuursorgaan, het leidinggevend orgaan of het toezichthoudend orgaan voor meer dan de helft door de staat, zijn territoriale lichamen of andere publiekrechtelijke instellingen zijn aangewezen.\"."
+                },
+                {
+                    "name": "definition-nl",
+                    "value": "Een overheid, een parastatale, of een organisatie die publieke diensten aanbiedt die door een overheid worden verzorgd, uitbesteed of gesubsidieerd"
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Publieke Organisatie"
+                },
+                {
+                    "name": "uri",
+                    "value": "http://data.europa.eu/m8g/PublicOrganisation"
+                }
+            ],
+            "attributes": [
+                {
+                    "name": "werkingsgebied",
+                    "type": "Plaats"
+                }
+            ]
+        },
+        {
+            "name": "OSLO-Persoon",
+            "ID": "EAPK_6A467D12_6EA7_4afd_9FEC_BE530C46DB8F",
+            "type": "uml:Package",
+            "package": "EAPK_C01B4F0F_6C80_4320_8586_E6681488CB99",
+            "tags": []
+        },
+        {
+            "name": "Persoon",
+            "ID": "EAID_B23DDB57_742A_4fc0_826A_F7B6FBF90797",
+            "type": "uml:Class",
+            "package": "EAPK_6A467D12_6EA7_4afd_9FEC_BE530C46DB8F",
+            "tags": [
+                {
+                    "name": "ap-definition-nl",
+                    "value": "Natuurlijk persoon.#NOTES# "
+                },
+                {
+                    "name": "ap-usageNote-nl",
+                    "value": "NOTE#NOTES#In de rechtspraak betreft het een persoon (in de wettelijke betekenis, ttz met eigen rechtspersoonlijkheid) van de menselijke soort, ttz een fysiek persoon. Tegenhanger is de rechtspersoon, een juridische constructie die een private of publieke organisatie dezelfde rechtspersoonlijkheid geeft als een natuurlijk persoon (kan bv ook schulden hebben, contracten afsluiten, aangeklaagd worden etc)."
+                },
+                {
+                    "name": "definition-nl",
+                    "value": "Een mens (individu) die in het recht als rechtssubject is erkend en daarmee drager is van wettelijke rechten en plichten."
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Persoon"
+                },
+                {
+                    "name": "uri",
+                    "value": "http://www.w3.org/ns/person#Person"
+                }
+            ],
+            "attributes": [
+                {
+                    "name": "achternaam",
+                    "type": "String"
+                },
+                {
+                    "name": "contactinfo",
+                    "type": "ContactInfo"
+                },
+                {
+                    "name": "voornaam",
+                    "type": "String"
+                }
+            ]
+        },
+        {
+            "name": "Dummy",
+            "ID": "EAPK_0D37B308_BB49_4b68_91D3_6082A6D2A373",
+            "type": "uml:Package",
+            "package": "EAPK_C01B4F0F_6C80_4320_8586_E6681488CB99",
+            "tags": []
+        },
+        {
+            "name": "PublicatieExpressie",
+            "ID": "EAID_6B582158_6A15_4650_8AD0_A9319718C60B",
+            "type": "uml:Class",
+            "package": "EAPK_0D37B308_BB49_4b68_91D3_6082A6D2A373",
+            "tags": [
+                {
+                    "name": "label-nl",
+                    "value": "Publicatie expressie"
+                }
+            ]
+        },
+        {
+            "name": "OSLO-Generiek",
+            "ID": "EAPK_5D62B23D_C021_40d4_BA63_7BD90258B834",
+            "type": "uml:Package",
+            "package": "EAPK_C01B4F0F_6C80_4320_8586_E6681488CB99",
+            "tags": []
+        },
+        {
+            "name": "Agent",
+            "ID": "EAID_F032CEA0_9693_4adf_8B4D_EEC99C1F4D07",
+            "type": "uml:Class",
+            "package": "EAPK_5D62B23D_C021_40d4_BA63_7BD90258B834",
+            "tags": [
+                {
+                    "name": "ap-definition-nl",
+                    "value": "Iemand die of iets dat kan handelen of een effect kan teweeg brengen.#NOTES# "
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Agent"
+                },
+                {
+                    "name": "uri",
+                    "value": "http://purl.org/dc/terms/Agent"
+                }
+            ]
+        },
+        {
+            "name": "Document",
+            "ID": "EAID_382AF0E0_08CC_4ca7_9EF6_B8C9B3EC13F1",
+            "type": "uml:Class",
+            "package": "EAPK_5D62B23D_C021_40d4_BA63_7BD90258B834",
+            "tags": [
+                {
+                    "name": "ap-definition-nl",
+                    "value": "Een origineel werk in de brede zin (een verslag,een opname,een boek...)."
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Document"
+                },
+                {
+                    "name": "uri",
+                    "value": "http://xmlns.com/foaf/0.1/Document"
+                }
+            ]
+        },
+        {
+            "name": "Plaats",
+            "ID": "EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209",
+            "type": "uml:Class",
+            "package": "EAPK_5D62B23D_C021_40d4_BA63_7BD90258B834",
+            "tags": [
+                {
+                    "name": "ap-defition-nl",
+                    "value": "Een ruimtelijk gebied of benoemde plaats."
+                },
+                {
+                    "name": "ap-label-nl",
+                    "value": "Plaats"
+                },
+                {
+                    "name": "definition-nl",
+                    "value": "Een ruimtelijk gebied of benoemde plaats."
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Locatie"
+                },
+                {
+                    "name": "uri",
+                    "value": "http://purl.org/dc/terms/Location"
+                }
+            ],
+            "attributes": [
+                {
+                    "name": "geometrie",
+                    "type": "Geometrie",
+                    "definition": "Geometrie van de plaats of het gebied."
+                },
+                {
+                    "name": "plaatsnaam",
+                    "type": "GeografischeNaam",
+                    "definition": "Naam van de plaats of van het gebied."
+                }
+            ]
+        },
+        {
+            "name": "Plaats",
+            "ID": "EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209",
+            "type": "uml:Class",
+            "package": "EAPK_5D62B23D_C021_40d4_BA63_7BD90258B834",
+            "tags": [
+                {
+                    "name": "ap-defition-nl",
+                    "value": "Een ruimtelijk gebied of benoemde plaats."
+                },
+                {
+                    "name": "ap-label-nl",
+                    "value": "Plaats"
+                },
+                {
+                    "name": "definition-nl",
+                    "value": "Een ruimtelijk gebied of benoemde plaats."
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Locatie"
+                },
+                {
+                    "name": "uri",
+                    "value": "http://purl.org/dc/terms/Location"
+                }
+            ],
+            "attributes": [
+                {
+                    "name": "geometrie",
+                    "type": "Geometrie",
+                    "definition": "Geometrie van de plaats of het gebied."
+                },
+                {
+                    "name": "plaatsnaam",
+                    "type": "GeografischeNaam",
+                    "definition": "Naam van de plaats of van het gebied."
+                }
+            ]
+        },
+        {
+            "name": "Plaats",
+            "ID": "EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209",
+            "type": "uml:Class",
+            "package": "EAPK_5D62B23D_C021_40d4_BA63_7BD90258B834",
+            "tags": [
+                {
+                    "name": "ap-defition-nl",
+                    "value": "Een ruimtelijk gebied of benoemde plaats."
+                },
+                {
+                    "name": "ap-label-nl",
+                    "value": "Plaats"
+                },
+                {
+                    "name": "definition-nl",
+                    "value": "Een ruimtelijk gebied of benoemde plaats."
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Locatie"
+                },
+                {
+                    "name": "uri",
+                    "value": "http://purl.org/dc/terms/Location"
+                }
+            ],
+            "attributes": [
+                {
+                    "name": "geometrie",
+                    "type": "Geometrie",
+                    "definition": "Geometrie van de plaats of het gebied."
+                },
+                {
+                    "name": "plaatsnaam",
+                    "type": "GeografischeNaam",
+                    "definition": "Naam van de plaats of van het gebied."
+                }
+            ]
+        },
+        {
+            "name": "Plaats",
+            "ID": "EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209",
+            "type": "uml:Class",
+            "package": "EAPK_5D62B23D_C021_40d4_BA63_7BD90258B834",
+            "tags": [
+                {
+                    "name": "ap-defition-nl",
+                    "value": "Een ruimtelijk gebied of benoemde plaats."
+                },
+                {
+                    "name": "ap-label-nl",
+                    "value": "Plaats"
+                },
+                {
+                    "name": "definition-nl",
+                    "value": "Een ruimtelijk gebied of benoemde plaats."
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Locatie"
+                },
+                {
+                    "name": "uri",
+                    "value": "http://purl.org/dc/terms/Location"
+                }
+            ],
+            "attributes": [
+                {
+                    "name": "geometrie",
+                    "type": "Geometrie",
+                    "definition": "Geometrie van de plaats of het gebied."
+                },
+                {
+                    "name": "plaatsnaam",
+                    "type": "GeografischeNaam",
+                    "definition": "Naam van de plaats of van het gebied."
+                }
+            ]
+        },
+        {
+            "name": "Plaats",
+            "ID": "EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209",
+            "type": "uml:Class",
+            "package": "EAPK_5D62B23D_C021_40d4_BA63_7BD90258B834",
+            "tags": [
+                {
+                    "name": "ap-defition-nl",
+                    "value": "Een ruimtelijk gebied of benoemde plaats."
+                },
+                {
+                    "name": "ap-label-nl",
+                    "value": "Plaats"
+                },
+                {
+                    "name": "definition-nl",
+                    "value": "Een ruimtelijk gebied of benoemde plaats."
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Locatie"
+                },
+                {
+                    "name": "uri",
+                    "value": "http://purl.org/dc/terms/Location"
+                }
+            ],
+            "attributes": [
+                {
+                    "name": "geometrie",
+                    "type": "Geometrie",
+                    "definition": "Geometrie van de plaats of het gebied."
+                },
+                {
+                    "name": "plaatsnaam",
+                    "type": "GeografischeNaam",
+                    "definition": "Naam van de plaats of van het gebied."
+                }
+            ]
+        },
+        {
+            "name": "Plaats",
+            "ID": "EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209",
+            "type": "uml:Class",
+            "package": "EAPK_5D62B23D_C021_40d4_BA63_7BD90258B834",
+            "tags": [
+                {
+                    "name": "ap-defition-nl",
+                    "value": "Een ruimtelijk gebied of benoemde plaats."
+                },
+                {
+                    "name": "ap-label-nl",
+                    "value": "Plaats"
+                },
+                {
+                    "name": "definition-nl",
+                    "value": "Een ruimtelijk gebied of benoemde plaats."
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Locatie"
+                },
+                {
+                    "name": "uri",
+                    "value": "http://purl.org/dc/terms/Location"
+                }
+            ],
+            "attributes": [
+                {
+                    "name": "geometrie",
+                    "type": "Geometrie",
+                    "definition": "Geometrie van de plaats of het gebied."
+                },
+                {
+                    "name": "plaatsnaam",
+                    "type": "GeografischeNaam",
+                    "definition": "Naam van de plaats of van het gebied."
+                }
+            ]
+        },
+        {
+            "name": "Plaats",
+            "ID": "EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209",
+            "type": "uml:Class",
+            "package": "EAPK_5D62B23D_C021_40d4_BA63_7BD90258B834",
+            "tags": [
+                {
+                    "name": "ap-defition-nl",
+                    "value": "Een ruimtelijk gebied of benoemde plaats."
+                },
+                {
+                    "name": "ap-label-nl",
+                    "value": "Plaats"
+                },
+                {
+                    "name": "definition-nl",
+                    "value": "Een ruimtelijk gebied of benoemde plaats."
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Locatie"
+                },
+                {
+                    "name": "uri",
+                    "value": "http://purl.org/dc/terms/Location"
+                }
+            ],
+            "attributes": [
+                {
+                    "name": "geometrie",
+                    "type": "Geometrie",
+                    "definition": "Geometrie van de plaats of het gebied."
+                },
+                {
+                    "name": "plaatsnaam",
+                    "type": "GeografischeNaam",
+                    "definition": "Naam van de plaats of van het gebied."
+                }
+            ]
+        },
+        {
+            "name": "Plaats",
+            "ID": "EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209",
+            "type": "uml:Class",
+            "package": "EAPK_5D62B23D_C021_40d4_BA63_7BD90258B834",
+            "tags": [
+                {
+                    "name": "ap-defition-nl",
+                    "value": "Een ruimtelijk gebied of benoemde plaats."
+                },
+                {
+                    "name": "ap-label-nl",
+                    "value": "Plaats"
+                },
+                {
+                    "name": "definition-nl",
+                    "value": "Een ruimtelijk gebied of benoemde plaats."
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Locatie"
+                },
+                {
+                    "name": "uri",
+                    "value": "http://purl.org/dc/terms/Location"
+                }
+            ],
+            "attributes": [
+                {
+                    "name": "geometrie",
+                    "type": "Geometrie",
+                    "definition": "Geometrie van de plaats of het gebied."
+                },
+                {
+                    "name": "plaatsnaam",
+                    "type": "GeografischeNaam",
+                    "definition": "Naam van de plaats of van het gebied."
+                }
+            ]
+        },
+        {
+            "name": "Plaats",
+            "ID": "EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209",
+            "type": "uml:Class",
+            "package": "EAPK_5D62B23D_C021_40d4_BA63_7BD90258B834",
+            "tags": [
+                {
+                    "name": "ap-defition-nl",
+                    "value": "Een ruimtelijk gebied of benoemde plaats."
+                },
+                {
+                    "name": "ap-label-nl",
+                    "value": "Plaats"
+                },
+                {
+                    "name": "definition-nl",
+                    "value": "Een ruimtelijk gebied of benoemde plaats."
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Locatie"
+                },
+                {
+                    "name": "uri",
+                    "value": "http://purl.org/dc/terms/Location"
+                }
+            ],
+            "attributes": [
+                {
+                    "name": "geometrie",
+                    "type": "Geometrie",
+                    "definition": "Geometrie van de plaats of het gebied."
+                },
+                {
+                    "name": "plaatsnaam",
+                    "type": "GeografischeNaam",
+                    "definition": "Naam van de plaats of van het gebied."
+                }
+            ]
+        },
+        {
+            "name": "Plaats",
+            "ID": "EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209",
+            "type": "uml:Class",
+            "package": "EAPK_5D62B23D_C021_40d4_BA63_7BD90258B834",
+            "tags": [
+                {
+                    "name": "ap-defition-nl",
+                    "value": "Een ruimtelijk gebied of benoemde plaats."
+                },
+                {
+                    "name": "ap-label-nl",
+                    "value": "Plaats"
+                },
+                {
+                    "name": "definition-nl",
+                    "value": "Een ruimtelijk gebied of benoemde plaats."
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Locatie"
+                },
+                {
+                    "name": "uri",
+                    "value": "http://purl.org/dc/terms/Location"
+                }
+            ],
+            "attributes": [
+                {
+                    "name": "geometrie",
+                    "type": "Geometrie",
+                    "definition": "Geometrie van de plaats of het gebied."
+                },
+                {
+                    "name": "plaatsnaam",
+                    "type": "GeografischeNaam",
+                    "definition": "Naam van de plaats of van het gebied."
+                }
+            ]
+        },
+        {
+            "name": "Plaats",
+            "ID": "EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209",
+            "type": "uml:Class",
+            "package": "EAPK_5D62B23D_C021_40d4_BA63_7BD90258B834",
+            "tags": [
+                {
+                    "name": "ap-defition-nl",
+                    "value": "Een ruimtelijk gebied of benoemde plaats."
+                },
+                {
+                    "name": "ap-label-nl",
+                    "value": "Plaats"
+                },
+                {
+                    "name": "definition-nl",
+                    "value": "Een ruimtelijk gebied of benoemde plaats."
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Locatie"
+                },
+                {
+                    "name": "uri",
+                    "value": "http://purl.org/dc/terms/Location"
+                }
+            ],
+            "attributes": [
+                {
+                    "name": "geometrie",
+                    "type": "Geometrie",
+                    "definition": "Geometrie van de plaats of het gebied."
+                },
+                {
+                    "name": "plaatsnaam",
+                    "type": "GeografischeNaam",
+                    "definition": "Naam van de plaats of van het gebied."
+                }
+            ]
+        },
+        {
+            "name": "Plaats",
+            "ID": "EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209",
+            "type": "uml:Class",
+            "package": "EAPK_5D62B23D_C021_40d4_BA63_7BD90258B834",
+            "tags": [
+                {
+                    "name": "ap-defition-nl",
+                    "value": "Een ruimtelijk gebied of benoemde plaats."
+                },
+                {
+                    "name": "ap-label-nl",
+                    "value": "Plaats"
+                },
+                {
+                    "name": "definition-nl",
+                    "value": "Een ruimtelijk gebied of benoemde plaats."
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Locatie"
+                },
+                {
+                    "name": "uri",
+                    "value": "http://purl.org/dc/terms/Location"
+                }
+            ],
+            "attributes": [
+                {
+                    "name": "geometrie",
+                    "type": "Geometrie",
+                    "definition": "Geometrie van de plaats of het gebied."
+                },
+                {
+                    "name": "plaatsnaam",
+                    "type": "GeografischeNaam",
+                    "definition": "Naam van de plaats of van het gebied."
+                }
+            ]
+        },
+        {
+            "name": "OSLO-Publicaties",
+            "ID": "EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035",
+            "type": "uml:Package",
+            "package": "EAPK_C01B4F0F_6C80_4320_8586_E6681488CB99",
+            "tags": [
+                {
+                    "name": "baseURI",
+                    "value": "https://data.vlaanderen.be/ns/campagne/publicatie#"
+                }
+            ]
+        },
+        {
+            "name": "Advertentie",
+            "ID": "EAID_F9D409C3_AADE_4772_A440_C9C5DA9577A5",
+            "type": "uml:Class",
+            "package": "EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035",
+            "tags": [
+                {
+                    "name": "definition-nl",
+                    "value": "Een promotiemiddel die bedoeld is de lezer ervan te verleiden tot een bepaalde actie"
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Advertentie"
+                }
+            ]
+        },
+        {
+            "name": "Adverteren",
+            "ID": "EAID_7BBE73EB_C2C2_43a6_95D7_A808936477E0",
+            "type": "uml:Class",
+            "package": "EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035",
+            "tags": [
+                {
+                    "name": "definition-nl",
+                    "value": "Het publiceren van een advertentie"
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Advertentie event"
+                }
+            ]
+        },
+        {
+            "name": "Campagne",
+            "ID": "EAID_028B5CCB_DB8B_4e6c_9469_380880E15BB0",
+            "type": "uml:Class",
+            "package": "EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035",
+            "tags": [
+                {
+                    "name": "definition-nl",
+                    "value": "Een afgebakende set activiteiten met als doelstelling iets aan te prijzen of af te keuren"
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Campagne"
+                }
+            ],
+            "attributes": [
+                {
+                    "name": "budget",
+                    "type": "Kost",
+                    "definition": "Het budget dat vrijgemaakt is voor een campgne"
+                },
+                {
+                    "name": "gevoerdDoor",
+                    "type": "Agent"
+                },
+                {
+                    "name": "marketing",
+                    "type": "Marketing"
+                },
+                {
+                    "name": "tijd",
+                    "type": "Periode"
+                },
+                {
+                    "name": "type",
+                    "type": "CampagneType",
+                    "definition": "Verwijst naar de soort campagne die gevoerd wordt"
+                }
+            ]
+        },
+        {
+            "name": "CampagneComponent",
+            "ID": "EAID_20F1E6D6_9543_4cdf_9E1D_51917D268C49",
+            "type": "uml:Class",
+            "package": "EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035",
+            "tags": [
+                {
+                    "name": "definition-nl",
+                    "value": "Een onderdeel van een campagne"
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Campagne component"
+                }
+            ]
+        },
+        {
+            "name": "DirectMarketing",
+            "ID": "EAID_3CCC52DF_C2E1_4112_B242_75C01050A2E6",
+            "type": "uml:Class",
+            "package": "EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035",
+            "tags": [
+                {
+                    "name": "definition-nl",
+                    "value": "Direct marketing is directe communicatie met individuele consumenten met als doel een antwoord te krijgen"
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Direct marketing"
+                }
+            ]
+        },
+        {
+            "name": "Distributie",
+            "ID": "EAID_9958260D_BED0_427f_A222_F55B137F2405",
+            "type": "uml:Class",
+            "package": "EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035",
+            "tags": [
+                {
+                    "name": "label-nl",
+                    "value": "Distributie"
+                }
+            ],
+            "attributes": [
+                {
+                    "name": "drager",
+                    "type": "Drager"
+                },
+                {
+                    "name": "kanaal",
+                    "type": "Publicatiekanaal",
+                    "definition": "Het kanaal waarmee de publicatie getoond wordt"
+                },
+                {
+                    "name": "marketing",
+                    "type": "Marketing"
+                },
+                {
+                    "name": "periode",
+                    "type": "Periode"
+                }
+            ]
+        },
+        {
+            "name": "Document",
+            "ID": "EAID_71E407C6_296A_4f5f_A4FE_ADCB2FA16F53",
+            "type": "uml:Class",
+            "package": "EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035",
+            "tags": []
+        },
+        {
+            "name": "Audio",
+            "ID": "EAID_7715E23E_D3D9_4e48_8231_64BEE57C0596",
+            "type": "uml:Class",
+            "package": "EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035",
+            "tags": [
+                {
+                    "name": "definition-nl",
+                    "value": "Geluid"
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Audio"
+                }
+            ]
+        },
+        {
+            "name": "Beeld",
+            "ID": "EAID_4DC02084_021D_443f_8BF2_9E45966D1251",
+            "type": "uml:Class",
+            "package": "EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035",
+            "tags": [
+                {
+                    "name": "definition-nl",
+                    "value": "Beeld"
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Beeld"
+                }
+            ],
+            "attributes": [
+                {
+                    "name": "bestandsindeling",
+                    "type": "BestandsindelingsType",
+                    "definition": "De extensie waarin de afbeelding is opgeslagen"
+                },
+                {
+                    "name": "resolutie",
+                    "type": "int",
+                    "definition": "De afmetingen van de afbeelding"
+                }
+            ]
+        },
+        {
+            "name": "Tekst",
+            "ID": "EAID_EA397639_9E37_4eb3_9778_39EE139E4A33",
+            "type": "uml:Class",
+            "package": "EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035",
+            "tags": [
+                {
+                    "name": "definition-nl",
+                    "value": "Een reeks letters of symbolen die in een communicatieve situatie als een geheel wordt ervaren"
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Tekst"
+                }
+            ]
+        },
+        {
+            "name": "Drager",
+            "ID": "EAID_84966F63_688B_4e5c_AD92_4A822E2F0DCC",
+            "type": "uml:Class",
+            "package": "EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035",
+            "tags": [
+                {
+                    "name": "label-nl",
+                    "value": "Drager"
+                }
+            ],
+            "attributes": [
+                {
+                    "name": "locatie",
+                    "type": "Locatie"
+                },
+                {
+                    "name": "type",
+                    "type": "Dragertype"
+                }
+            ]
+        },
+        {
+            "name": "ExpressieCreatie",
+            "ID": "EAID_BBAEDAC0_EECD_4d81_90A4_B16002C6CADA",
+            "type": "uml:Class",
+            "package": "EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035",
+            "tags": []
+        },
+        {
+            "name": "Impact",
+            "ID": "EAID_EC97C496_4616_45a7_9792_64757DB7E1E6",
+            "type": "uml:Class",
+            "package": "EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035",
+            "tags": [
+                {
+                    "name": "label-nl",
+                    "value": "Impact"
+                }
+            ],
+            "attributes": [
+                {
+                    "name": "doelgroep",
+                    "type": "DoelgroepType"
+                },
+                {
+                    "name": "kanaal",
+                    "type": "PublicatieKanaalType"
+                },
+                {
+                    "name": "type",
+                    "type": "PrestatieType"
+                },
+                {
+                    "name": "waarde",
+                    "type": "int"
+                }
+            ]
+        },
+        {
+            "name": "Marketing",
+            "ID": "EAID_7D78D8D6_3CDD_40c6_8337_0756CAB0C9C7",
+            "type": "uml:Class",
+            "package": "EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035",
+            "tags": [
+                {
+                    "name": "label-nl",
+                    "value": "Marketing"
+                }
+            ],
+            "attributes": [
+                {
+                    "name": "doelgroep",
+                    "type": "DoelgroepType"
+                }
+            ]
+        },
+        {
+            "name": "Materi\u00ebleKopie",
+            "ID": "EAID_4A25B588_9F20_4009_BF3C_B3607EE6FDFC",
+            "type": "uml:Class",
+            "package": "EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035",
+            "tags": [
+                {
+                    "name": "label-nl",
+                    "value": "Materi\u00eble kopie"
+                }
+            ]
+        },
+        {
+            "name": "Procedure",
+            "ID": "EAID_4A1B577A_3A11_47c4_93A2_69F104255F04",
+            "type": "uml:Class",
+            "package": "EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035",
+            "tags": [
+                {
+                    "name": "definition-nl",
+                    "value": "Een vastgelegde manier van handelingen uitvoeren"
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Procedure"
+                }
+            ]
+        },
+        {
+            "name": "Product",
+            "ID": "EAID_784DE001_FDF6_4fe9_9027_19C7482F70EE",
+            "type": "uml:Class",
+            "package": "EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035",
+            "tags": [
+                {
+                    "name": "label-nl",
+                    "value": "Product"
+                }
+            ],
+            "attributes": [
+                {
+                    "name": "beschrijving",
+                    "type": "TaalString"
+                },
+                {
+                    "name": "naam",
+                    "type": "TaalString"
+                },
+                {
+                    "name": "type",
+                    "type": "Producttype"
+                }
+            ]
+        },
+        {
+            "name": "Productie",
+            "ID": "EAID_17879136_2785_47e1_A3B7_B9550451EDDC",
+            "type": "uml:Class",
+            "package": "EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035",
+            "tags": []
+        },
+        {
+            "name": "Publicatiekanaal",
+            "ID": "EAID_0D43C1D6_321C_482d_B369_BF5D4FDC8282",
+            "type": "uml:Class",
+            "package": "EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035",
+            "tags": [
+                {
+                    "name": "label-nl",
+                    "value": "Publicatiekanaal"
+                }
+            ],
+            "attributes": [
+                {
+                    "name": "naam",
+                    "type": "TaalString"
+                },
+                {
+                    "name": "type",
+                    "type": "PublicatieKanaalType"
+                }
+            ]
+        },
+        {
+            "name": "PublicatieTool",
+            "ID": "EAID_C69260AD_BA81_45e1_A446_01FCB57FFDE0",
+            "type": "uml:Class",
+            "package": "EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035",
+            "tags": [
+                {
+                    "name": "label-nl",
+                    "value": "Publicatie tool"
+                }
+            ],
+            "attributes": [
+                {
+                    "name": "type",
+                    "type": "PublicatieToolType"
+                }
+            ]
+        },
+        {
+            "name": "PublicRelations",
+            "ID": "EAID_7D2AFF97_DD71_489a_840E_E2C72C832882",
+            "type": "uml:Class",
+            "package": "EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035",
+            "tags": [
+                {
+                    "name": "definition-nl",
+                    "value": "Public relations is de communicatie die als doel heeft om een goeie relatie op te bouwen met het clienteel van een organis.atie"
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Public relations"
+                }
+            ]
+        },
+        {
+            "name": "VerkoopPromotie",
+            "ID": "EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3",
+            "type": "uml:Class",
+            "package": "EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035",
+            "tags": [
+                {
+                    "name": "definition-nl",
+                    "value": "Verkoop promotie is een communicatie om de aankoop van een product of dienst te stimuleren"
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Verkoop promotie"
+                }
+            ]
+        },
+        {
+            "name": "VerkoopPromotie",
+            "ID": "EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3",
+            "type": "uml:Class",
+            "package": "EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035",
+            "tags": [
+                {
+                    "name": "definition-nl",
+                    "value": "Verkoop promotie is een communicatie om de aankoop van een product of dienst te stimuleren"
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Verkoop promotie"
+                }
+            ]
+        },
+        {
+            "name": "VerkoopPromotie",
+            "ID": "EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3",
+            "type": "uml:Class",
+            "package": "EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035",
+            "tags": [
+                {
+                    "name": "definition-nl",
+                    "value": "Verkoop promotie is een communicatie om de aankoop van een product of dienst te stimuleren"
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Verkoop promotie"
+                }
+            ]
+        },
+        {
+            "name": "VerkoopPromotie",
+            "ID": "EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3",
+            "type": "uml:Class",
+            "package": "EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035",
+            "tags": [
+                {
+                    "name": "definition-nl",
+                    "value": "Verkoop promotie is een communicatie om de aankoop van een product of dienst te stimuleren"
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Verkoop promotie"
+                }
+            ]
+        },
+        {
+            "name": "VerkoopPromotie",
+            "ID": "EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3",
+            "type": "uml:Class",
+            "package": "EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035",
+            "tags": [
+                {
+                    "name": "definition-nl",
+                    "value": "Verkoop promotie is een communicatie om de aankoop van een product of dienst te stimuleren"
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Verkoop promotie"
+                }
+            ]
+        },
+        {
+            "name": "VerkoopPromotie",
+            "ID": "EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3",
+            "type": "uml:Class",
+            "package": "EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035",
+            "tags": [
+                {
+                    "name": "definition-nl",
+                    "value": "Verkoop promotie is een communicatie om de aankoop van een product of dienst te stimuleren"
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Verkoop promotie"
+                }
+            ]
+        },
+        {
+            "name": "VerkoopPromotie",
+            "ID": "EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3",
+            "type": "uml:Class",
+            "package": "EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035",
+            "tags": [
+                {
+                    "name": "definition-nl",
+                    "value": "Verkoop promotie is een communicatie om de aankoop van een product of dienst te stimuleren"
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Verkoop promotie"
+                }
+            ]
+        },
+        {
+            "name": "VerkoopPromotie",
+            "ID": "EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3",
+            "type": "uml:Class",
+            "package": "EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035",
+            "tags": [
+                {
+                    "name": "definition-nl",
+                    "value": "Verkoop promotie is een communicatie om de aankoop van een product of dienst te stimuleren"
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Verkoop promotie"
+                }
+            ]
+        },
+        {
+            "name": "VerkoopPromotie",
+            "ID": "EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3",
+            "type": "uml:Class",
+            "package": "EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035",
+            "tags": [
+                {
+                    "name": "definition-nl",
+                    "value": "Verkoop promotie is een communicatie om de aankoop van een product of dienst te stimuleren"
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Verkoop promotie"
+                }
+            ]
+        },
+        {
+            "name": "VerkoopPromotie",
+            "ID": "EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3",
+            "type": "uml:Class",
+            "package": "EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035",
+            "tags": [
+                {
+                    "name": "definition-nl",
+                    "value": "Verkoop promotie is een communicatie om de aankoop van een product of dienst te stimuleren"
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Verkoop promotie"
+                }
+            ]
+        },
+        {
+            "name": "VerkoopPromotie",
+            "ID": "EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3",
+            "type": "uml:Class",
+            "package": "EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035",
+            "tags": [
+                {
+                    "name": "definition-nl",
+                    "value": "Verkoop promotie is een communicatie om de aankoop van een product of dienst te stimuleren"
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Verkoop promotie"
+                }
+            ]
+        },
+        {
+            "name": "VerkoopPromotie",
+            "ID": "EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3",
+            "type": "uml:Class",
+            "package": "EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035",
+            "tags": [
+                {
+                    "name": "definition-nl",
+                    "value": "Verkoop promotie is een communicatie om de aankoop van een product of dienst te stimuleren"
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Verkoop promotie"
+                }
+            ]
+        },
+        {
+            "name": "VerkoopPromotie",
+            "ID": "EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3",
+            "type": "uml:Class",
+            "package": "EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035",
+            "tags": [
+                {
+                    "name": "definition-nl",
+                    "value": "Verkoop promotie is een communicatie om de aankoop van een product of dienst te stimuleren"
+                },
+                {
+                    "name": "label-nl",
+                    "value": "Verkoop promotie"
+                }
+            ]
+        }
+    ]
+}

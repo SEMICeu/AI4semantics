@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "description": "Chat with the user to find creative brainstorm ideas for a text outline",
+  "execution_settings": {
+    "default": {
+      "max_tokens": 2000,
+      "temperature": 0.7,
+      "top_p": 0.0,
+      "presence_penalty": 0.0,
+      "frequency_penalty": 0.0,
+      "stop_sequences": [
+        "[done]"
+      ]
+    }
+  },
+  "input_variables": [
+    {
+      "name":"history",
+      "description":"history of the conversation",
+      "default":""
+    }
+  ]
+}

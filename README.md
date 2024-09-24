@@ -1,1 +1,1 @@
-# AI4semantics
+# AIforSemantics

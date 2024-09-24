@@ -1,0 +1,1064 @@
+<?xml version='1.0' encoding='windows-1252'?>
+<xmi:XMI xmlns:uml="http://schema.omg.org/spec/UML/2.1"
+	xmlns:xmi="http://schema.omg.org/spec/XMI/2.1" xmi:version="2.1">
+	<xmi:Documentation exporter="Enterprise Architect" exporterVersion="6.5" />
+	<uml:Model xmi:type="uml:Model" name="EA_Model" visibility="public">
+		<packagedElement xmi:id="EAPK_C01B4F0F_6C80_4320_8586_E6681488CB99" xmi:type="uml:Package"
+			name="model">
+			<packagedElement xmi:id="EAPK_920AF9C5_5E38_44bf_8F9B_37EE5F14DE38"
+				xmi:type="uml:Package" name="FRBR">
+				<packagedElement xmi:id="EAID_45B2601C_7507_4ad0_82D7_398263C7E096"
+					xmi:type="uml:Class" name="Informatieobject" />
+				<packagedElement xmi:id="EAID_34A0432C_41CF_4e9f_83D4_F9432CCD3F66"
+					xmi:type="uml:Class" name="MensgemaaktDing" />
+				<packagedElement xmi:id="EAID_88716C1D_A44A_4284_B3C7_812E5B8CCDFA"
+					xmi:type="uml:Class" name="PublicatieEvent" />
+				<packagedElement xmi:id="EAID_D3A73D62_72FB_4190_88F0_CB12D96B60E2"
+					xmi:type="uml:Class" name="PublicatieExpressie" />
+				<packagedElement xmi:id="EAID_BFA1C176_D7CE_4883_A101_E9A007815D34"
+					xmi:type="uml:Class" name="ZelfstandigeExpressie" />
+			</packagedElement>
+			<packagedElement xmi:id="EAPK_1CD0475F_CDD5_4c5a_A278_67789EBCF918"
+				xmi:type="uml:Package" name="OSLO-Organisatie-Basis">
+				<packagedElement xmi:id="EAID_FE66D1CA_89B3_448b_9988_7786A948C92B"
+					xmi:type="uml:Class" name="FormeleOrganisatie" />
+				<packagedElement xmi:id="EAID_ED99AD20_4DD4_4583_8A78_B19AD7E95572"
+					xmi:type="uml:Class" name="GeregistreerdeOrganisatie" />
+				<packagedElement xmi:id="EAID_4ACCBF47_D00D_4b86_B933_FFFAC3C4F7C6"
+					xmi:type="uml:Class" name="Organisatie" />
+				<packagedElement xmi:id="EAID_DA62856D_B97B_47ca_8C66_B37254472277"
+					xmi:type="uml:Class" name="Organisatie - Copy" />
+				<packagedElement xmi:id="EAID_EE2955AC_4702_48ab_A672_F8020377A11C"
+					xmi:type="uml:Class" name="PubliekeOrganisatie" />
+				<packagedElement xmi:id="EAID_EE2955AC_4702_48ab_A672_F8020377A11C"
+					xmi:type="uml:Class" name="PubliekeOrganisatie" />
+				<packagedElement xmi:id="EAID_EE2955AC_4702_48ab_A672_F8020377A11C"
+					xmi:type="uml:Class" name="PubliekeOrganisatie" />
+				<packagedElement xmi:id="EAID_EE2955AC_4702_48ab_A672_F8020377A11C"
+					xmi:type="uml:Class" name="PubliekeOrganisatie" />
+				<packagedElement xmi:id="EAID_EE2955AC_4702_48ab_A672_F8020377A11C"
+					xmi:type="uml:Class" name="PubliekeOrganisatie" />
+				<packagedElement xmi:id="EAID_EE2955AC_4702_48ab_A672_F8020377A11C"
+					xmi:type="uml:Class" name="PubliekeOrganisatie" />
+				<packagedElement xmi:id="EAID_EE2955AC_4702_48ab_A672_F8020377A11C"
+					xmi:type="uml:Class" name="PubliekeOrganisatie" />
+				<packagedElement xmi:id="EAID_EE2955AC_4702_48ab_A672_F8020377A11C"
+					xmi:type="uml:Class" name="PubliekeOrganisatie" />
+			</packagedElement>
+			<packagedElement xmi:id="EAPK_6A467D12_6EA7_4afd_9FEC_BE530C46DB8F"
+				xmi:type="uml:Package" name="OSLO-Persoon">
+				<packagedElement xmi:id="EAID_B23DDB57_742A_4fc0_826A_F7B6FBF90797"
+					xmi:type="uml:Class" name="Persoon" />
+			</packagedElement>
+			<packagedElement xmi:id="EAPK_0D37B308_BB49_4b68_91D3_6082A6D2A373"
+				xmi:type="uml:Package" name="Dummy">
+				<packagedElement xmi:id="EAID_6B582158_6A15_4650_8AD0_A9319718C60B"
+					xmi:type="uml:Class" name="PublicatieExpressie" />
+			</packagedElement>
+			<packagedElement xmi:id="EAPK_5D62B23D_C021_40d4_BA63_7BD90258B834"
+				xmi:type="uml:Package" name="OSLO-Generiek">
+				<packagedElement xmi:id="EAID_F032CEA0_9693_4adf_8B4D_EEC99C1F4D07"
+					xmi:type="uml:Class" name="Agent" />
+				<packagedElement xmi:id="EAID_382AF0E0_08CC_4ca7_9EF6_B8C9B3EC13F1"
+					xmi:type="uml:Class" name="Document" />
+				<packagedElement xmi:id="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209"
+					xmi:type="uml:Class" name="Plaats" />
+				<packagedElement xmi:id="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209"
+					xmi:type="uml:Class" name="Plaats" />
+				<packagedElement xmi:id="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209"
+					xmi:type="uml:Class" name="Plaats" />
+				<packagedElement xmi:id="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209"
+					xmi:type="uml:Class" name="Plaats" />
+				<packagedElement xmi:id="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209"
+					xmi:type="uml:Class" name="Plaats" />
+				<packagedElement xmi:id="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209"
+					xmi:type="uml:Class" name="Plaats" />
+				<packagedElement xmi:id="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209"
+					xmi:type="uml:Class" name="Plaats" />
+				<packagedElement xmi:id="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209"
+					xmi:type="uml:Class" name="Plaats" />
+				<packagedElement xmi:id="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209"
+					xmi:type="uml:Class" name="Plaats" />
+				<packagedElement xmi:id="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209"
+					xmi:type="uml:Class" name="Plaats" />
+				<packagedElement xmi:id="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209"
+					xmi:type="uml:Class" name="Plaats" />
+				<packagedElement xmi:id="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209"
+					xmi:type="uml:Class" name="Plaats" />
+			</packagedElement>
+			<packagedElement xmi:id="EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035"
+				xmi:type="uml:Package" name="OSLO-Publicaties">
+				<packagedElement xmi:id="EAID_F9D409C3_AADE_4772_A440_C9C5DA9577A5"
+					xmi:type="uml:Class" name="Advertentie" />
+				<packagedElement xmi:id="EAID_7BBE73EB_C2C2_43a6_95D7_A808936477E0"
+					xmi:type="uml:Class" name="Adverteren" />
+				<packagedElement xmi:id="EAID_028B5CCB_DB8B_4e6c_9469_380880E15BB0"
+					xmi:type="uml:Class" name="Campagne" />
+				<packagedElement xmi:id="EAID_20F1E6D6_9543_4cdf_9E1D_51917D268C49"
+					xmi:type="uml:Class" name="CampagneComponent" />
+				<packagedElement xmi:id="EAID_3CCC52DF_C2E1_4112_B242_75C01050A2E6"
+					xmi:type="uml:Class" name="DirectMarketing" />
+				<packagedElement xmi:id="EAID_9958260D_BED0_427f_A222_F55B137F2405"
+					xmi:type="uml:Class" name="Distributie" />
+				<packagedElement xmi:id="EAID_71E407C6_296A_4f5f_A4FE_ADCB2FA16F53"
+					xmi:type="uml:Class" name="Document" />
+				<packagedElement xmi:id="EAID_7715E23E_D3D9_4e48_8231_64BEE57C0596"
+					xmi:type="uml:Class" name="Audio" />
+				<packagedElement xmi:id="EAID_4DC02084_021D_443f_8BF2_9E45966D1251"
+					xmi:type="uml:Class" name="Beeld" />
+				<packagedElement xmi:id="EAID_EA397639_9E37_4eb3_9778_39EE139E4A33"
+					xmi:type="uml:Class" name="Tekst" />
+				<packagedElement xmi:id="EAID_84966F63_688B_4e5c_AD92_4A822E2F0DCC"
+					xmi:type="uml:Class" name="Drager" />
+				<packagedElement xmi:id="EAID_BBAEDAC0_EECD_4d81_90A4_B16002C6CADA"
+					xmi:type="uml:Class" name="ExpressieCreatie" />
+				<packagedElement xmi:id="EAID_EC97C496_4616_45a7_9792_64757DB7E1E6"
+					xmi:type="uml:Class" name="Impact" />
+				<packagedElement xmi:id="EAID_7D78D8D6_3CDD_40c6_8337_0756CAB0C9C7"
+					xmi:type="uml:Class" name="Marketing" />
+				<packagedElement xmi:id="EAID_4A25B588_9F20_4009_BF3C_B3607EE6FDFC"
+					xmi:type="uml:Class" name="Materi�leKopie" />
+				<packagedElement xmi:id="EAID_4A1B577A_3A11_47c4_93A2_69F104255F04"
+					xmi:type="uml:Class" name="Procedure" />
+				<packagedElement xmi:id="EAID_784DE001_FDF6_4fe9_9027_19C7482F70EE"
+					xmi:type="uml:Class" name="Product" />
+				<packagedElement xmi:id="EAID_17879136_2785_47e1_A3B7_B9550451EDDC"
+					xmi:type="uml:Class" name="Productie" />
+				<packagedElement xmi:id="EAID_0D43C1D6_321C_482d_B369_BF5D4FDC8282"
+					xmi:type="uml:Class" name="Publicatiekanaal" />
+				<packagedElement xmi:id="EAID_C69260AD_BA81_45e1_A446_01FCB57FFDE0"
+					xmi:type="uml:Class" name="PublicatieTool" />
+				<packagedElement xmi:id="EAID_7D2AFF97_DD71_489a_840E_E2C72C832882"
+					xmi:type="uml:Class" name="PublicRelations" />
+				<packagedElement xmi:id="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3"
+					xmi:type="uml:Class" name="VerkoopPromotie" />
+				<packagedElement xmi:id="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3"
+					xmi:type="uml:Class" name="VerkoopPromotie" />
+				<packagedElement xmi:id="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3"
+					xmi:type="uml:Class" name="VerkoopPromotie" />
+				<packagedElement xmi:id="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3"
+					xmi:type="uml:Class" name="VerkoopPromotie" />
+				<packagedElement xmi:id="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3"
+					xmi:type="uml:Class" name="VerkoopPromotie" />
+				<packagedElement xmi:id="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3"
+					xmi:type="uml:Class" name="VerkoopPromotie" />
+				<packagedElement xmi:id="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3"
+					xmi:type="uml:Class" name="VerkoopPromotie" />
+				<packagedElement xmi:id="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3"
+					xmi:type="uml:Class" name="VerkoopPromotie" />
+				<packagedElement xmi:id="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3"
+					xmi:type="uml:Class" name="VerkoopPromotie" />
+				<packagedElement xmi:id="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3"
+					xmi:type="uml:Class" name="VerkoopPromotie" />
+				<packagedElement xmi:id="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3"
+					xmi:type="uml:Class" name="VerkoopPromotie" />
+				<packagedElement xmi:id="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3"
+					xmi:type="uml:Class" name="VerkoopPromotie" />
+				<packagedElement xmi:id="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3"
+					xmi:type="uml:Class" name="VerkoopPromotie" />
+			</packagedElement>
+		</packagedElement>
+	</uml:Model>
+	<xmi:Extension extender="Enterprise Architect" extenderID="6.5">
+		<elements>
+			<element xmi:idref="EAPK_C01B4F0F_6C80_4320_8586_E6681488CB99" xmi:type="uml:Package"
+				name="model">
+				<model package2="EAPK_C01B4F0F_6C80_4320_8586_E6681488CB99" />
+				<tags>
+					<tag name="gmlProfileSchema"
+						value="#NOTES#Description: URL of the schema location of a GML profile (optional)&#10;"
+						modelElement="EAPK_C01B4F0F_6C80_4320_8586_E6681488CB99" />
+					<tag name="targetNamespace"
+						value="FIXME#NOTES#Default: FIXME&#10;Description: Target XML namespace of the application schema&#10;"
+						modelElement="EAPK_C01B4F0F_6C80_4320_8586_E6681488CB99" />
+					<tag name="version"
+						value="FIXME#NOTES#Default: FIXME&#10;Description: Current version of the application schema&#10;"
+						modelElement="EAPK_C01B4F0F_6C80_4320_8586_E6681488CB99" />
+					<tag name="xmlns"
+						value="FIXME#NOTES#Default: FIXME&#10;Description: Namespace prefix to be used as short form of the target namespace&#10;"
+						modelElement="EAPK_C01B4F0F_6C80_4320_8586_E6681488CB99" />
+					<tag name="xsdDocument"
+						value="FIXME#NOTES#Default: FIXME&#10;Description: Name of an XML Schema document to create representing the content of this package&#10;"
+						modelElement="EAPK_C01B4F0F_6C80_4320_8586_E6681488CB99" />
+					<tag name="xsdEncodingRule"
+						value="iso19136_2007_INSPIRE_Extensions#NOTES#Values: iso19136_2007 | iso19139_2007 | iso19136_2007_INSPIRE_Extensions&#10;Default: iso19136_2007_INSPIRE_Extensions&#10;Description: XML Schema encoding rule to apply&#10;"
+						modelElement="EAPK_C01B4F0F_6C80_4320_8586_E6681488CB99" />
+				</tags>
+			</element>
+			<element xmi:idref="EAPK_920AF9C5_5E38_44bf_8F9B_37EE5F14DE38" xmi:type="uml:Package"
+				name="FRBR">
+				<model package2="EAPK_920AF9C5_5E38_44bf_8F9B_37EE5F14DE38" />
+				<tags />
+			</element>
+			<element xmi:idref="EAID_45B2601C_7507_4ad0_82D7_398263C7E096" xmi:type="uml:Class"
+				name="Informatieobject">
+				<model package="EAPK_920AF9C5_5E38_44bf_8F9B_37EE5F14DE38" />
+				<tags>
+					<tag name="definition-nl"
+						value="Een op zichzelf staand geheel van gegevens met een eigen identiteit"
+						modelElement="EAID_45B2601C_7507_4ad0_82D7_398263C7E096" />
+					<tag name="label-nl" value="Informatie object"
+						modelElement="EAID_45B2601C_7507_4ad0_82D7_398263C7E096" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_34A0432C_41CF_4e9f_83D4_F9432CCD3F66" xmi:type="uml:Class"
+				name="MensgemaaktDing">
+				<model package="EAPK_920AF9C5_5E38_44bf_8F9B_37EE5F14DE38" />
+				<tags />
+			</element>
+			<element xmi:idref="EAID_88716C1D_A44A_4284_B3C7_812E5B8CCDFA" xmi:type="uml:Class"
+				name="PublicatieEvent">
+				<model package="EAPK_920AF9C5_5E38_44bf_8F9B_37EE5F14DE38" />
+				<tags>
+					<tag name="definition-nl" value="Het publiceren van een bepaalde communicatie"
+						modelElement="EAID_88716C1D_A44A_4284_B3C7_812E5B8CCDFA" />
+					<tag name="label-nl" value="Publicatie event"
+						modelElement="EAID_88716C1D_A44A_4284_B3C7_812E5B8CCDFA" />
+					<tag name="usageNote-nl"
+						value="Verwijst naar het moment dat een publicatie effectief tevoorschijn komt"
+						modelElement="EAID_88716C1D_A44A_4284_B3C7_812E5B8CCDFA" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_D3A73D62_72FB_4190_88F0_CB12D96B60E2" xmi:type="uml:Class"
+				name="PublicatieExpressie">
+				<model package="EAPK_920AF9C5_5E38_44bf_8F9B_37EE5F14DE38" />
+				<tags>
+					<tag name="definition-nl" value="De creatie van een bepaalde communicatie"
+						modelElement="EAID_D3A73D62_72FB_4190_88F0_CB12D96B60E2" />
+					<tag name="label-nl" value="Publicatie expressie"
+						modelElement="EAID_D3A73D62_72FB_4190_88F0_CB12D96B60E2" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_BFA1C176_D7CE_4883_A101_E9A007815D34" xmi:type="uml:Class"
+				name="ZelfstandigeExpressie">
+				<model package="EAPK_920AF9C5_5E38_44bf_8F9B_37EE5F14DE38" />
+				<tags>
+					<tag name="definition-nl" value="De manifestatie van een expressie"
+						modelElement="EAID_BFA1C176_D7CE_4883_A101_E9A007815D34" />
+					<tag name="label-nl" value="Zelfstandige expressie"
+						modelElement="EAID_BFA1C176_D7CE_4883_A101_E9A007815D34" />
+				</tags>
+			</element>
+			<element xmi:idref="EAPK_1CD0475F_CDD5_4c5a_A278_67789EBCF918" xmi:type="uml:Package"
+				name="OSLO-Organisatie-Basis">
+				<model package2="EAPK_1CD0475F_CDD5_4c5a_A278_67789EBCF918" />
+				<tags />
+			</element>
+			<element xmi:idref="EAID_FE66D1CA_89B3_448b_9988_7786A948C92B" xmi:type="uml:Class"
+				name="FormeleOrganisatie">
+				<model package="EAPK_1CD0475F_CDD5_4c5a_A278_67789EBCF918" />
+				<tags>
+					<tag name="ap-definition-nl"
+						value="Een erkende organisatie,erkend in brede zin of  meer specifiek in juridische zin met bijbehorende rechten en plichten.#NOTES# "
+						modelElement="EAID_FE66D1CA_89B3_448b_9988_7786A948C92B" />
+					<tag name="ap-usageNote-nl"
+						value="Bvb een bedrijf,een vzw,een overheidsorgaan,een kerkgemeenschap.#NOTES# "
+						modelElement="EAID_FE66D1CA_89B3_448b_9988_7786A948C92B" />
+					<tag name="label-nl" value="Formele Organisatie"
+						modelElement="EAID_FE66D1CA_89B3_448b_9988_7786A948C92B" />
+					<tag name="uri" value="http://www.w3.org/ns/org#FormalOrganization"
+						modelElement="EAID_FE66D1CA_89B3_448b_9988_7786A948C92B" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_ED99AD20_4DD4_4583_8A78_B19AD7E95572" xmi:type="uml:Class"
+				name="GeregistreerdeOrganisatie">
+				<model package="EAPK_1CD0475F_CDD5_4c5a_A278_67789EBCF918" />
+				<tags>
+					<tag name="ap-definition-nl"
+						value="Organisatie met een juridisch statuut vastgelegd door registratie. Vergelijk met een formele organisatie waarbij dit statuut ook op een andere manier verkregen kan zijn.#NOTES# "
+						modelElement="EAID_ED99AD20_4DD4_4583_8A78_B19AD7E95572" />
+					<tag name="ap-usageNote-nl"
+						value="In Belgi� moeten oa volgende organisaties zich registreren: vennootschap (nv,bvba etc),eenmanszaak,overheidsorgaan,stichting� Bij registratie krijgt de organisatie een ondernemingsnummer en worden zijn gegevens ingevoerd in de KBO.#NOTES# "
+						modelElement="EAID_ED99AD20_4DD4_4583_8A78_B19AD7E95572" />
+					<tag name="label-nl" value="Geregistreerde Organisatie"
+						modelElement="EAID_ED99AD20_4DD4_4583_8A78_B19AD7E95572" />
+					<tag name="uri" value="http://www.w3.org/ns/regorg#RegisteredOrganization"
+						modelElement="EAID_ED99AD20_4DD4_4583_8A78_B19AD7E95572" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_4ACCBF47_D00D_4b86_B933_FFFAC3C4F7C6" xmi:type="uml:Class"
+				name="Organisatie">
+				<model package="EAPK_1CD0475F_CDD5_4c5a_A278_67789EBCF918" />
+				<tags>
+					<tag name="ap-definition-nl"
+						value="NOTE#NOTES#Een aantal mensen georganiseerd in een gemeenschap of andere sociale, commerci�le of politieke structuur. De groep heeft een gemeenschappelijk doel of bestaansreden die de individuele leden ervan overstijgt en kan handelen als agent. Een organisatie heeft dikwijls een hi�rarchische structuur."
+						modelElement="EAID_4ACCBF47_D00D_4b86_B933_FFFAC3C4F7C6" />
+					<tag name="ap-usageNote-nl" value="#NOTES# "
+						modelElement="EAID_4ACCBF47_D00D_4b86_B933_FFFAC3C4F7C6" />
+					<tag name="definition-nl"
+						value="Een organisatie is een doelgerichte samenbundeling van kennis, vaardigheden en kracht tussen enkele (meestal drie of meer) personen die primair middelen en activiteiten aanwendt om te voorzien in de behoefte aan producten en/of diensten in haar omgeving"
+						modelElement="EAID_4ACCBF47_D00D_4b86_B933_FFFAC3C4F7C6" />
+					<tag name="label-nl" value="Organisatie"
+						modelElement="EAID_4ACCBF47_D00D_4b86_B933_FFFAC3C4F7C6" />
+					<tag name="uri" value="http://www.w3.org/ns/org#Organization"
+						modelElement="EAID_4ACCBF47_D00D_4b86_B933_FFFAC3C4F7C6" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_DA62856D_B97B_47ca_8C66_B37254472277" xmi:type="uml:Class"
+				name="Organisatie - Copy">
+				<model package="EAPK_1CD0475F_CDD5_4c5a_A278_67789EBCF918" />
+				<tags>
+					<tag name="ap-definition-nl"
+						value="NOTE#NOTES#Een aantal mensen georganiseerd in een gemeenschap of andere sociale, commerci�le of politieke structuur. De groep heeft een gemeenschappelijk doel of bestaansreden die de individuele leden ervan overstijgt en kan handelen als agent. Een organisatie heeft dikwijls een hi�rarchische structuur."
+						modelElement="EAID_DA62856D_B97B_47ca_8C66_B37254472277" />
+					<tag name="ap-label-nl" value="Organisatie"
+						modelElement="EAID_DA62856D_B97B_47ca_8C66_B37254472277" />
+					<tag name="definition-nl"
+						value="NOTE#NOTES#Een aantal mensen georganiseerd in een gemeenschap of andere sociale, commerci�le of politieke structuur. De groep heeft een gemeenschappelijk doel of bestaansreden die de individuele leden ervan overstijgt en kan handelen als agent. Een organisatie heeft dikwijls een hi�rarchische structuur."
+						modelElement="EAID_DA62856D_B97B_47ca_8C66_B37254472277" />
+					<tag name="label-nl" value="Organisatie"
+						modelElement="EAID_DA62856D_B97B_47ca_8C66_B37254472277" />
+					<tag name="uri" value="http://www.w3.org/ns/org#Organization"
+						modelElement="EAID_DA62856D_B97B_47ca_8C66_B37254472277" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_EE2955AC_4702_48ab_A672_F8020377A11C" xmi:type="uml:Class"
+				name="PubliekeOrganisatie">
+				<model package="EAPK_1CD0475F_CDD5_4c5a_A278_67789EBCF918" />
+				<tags>
+					<tag name="ap-definition-nl"
+						value="Een Organisatie die volgens een wettelijk kader behoort tot de publieke sector,ongeacht het bestuursniveau waarop dat kader van kracht is.#NOTES# "
+						modelElement="EAID_EE2955AC_4702_48ab_A672_F8020377A11C" />
+					<tag name="ap-usageNote-nl"
+						value="NOTE#NOTES#De overheids- en semioverheidsorganisaties die tot men zo tot de publieke sector kan rekenen worden in Europese richtlijn 2003/98/EG &quot;openbaar lichaam&quot; genoemd en gedefinieerd als: &quot;de staat, zijn territoriale lichamen, publiekrechtelijke instellingen, en verenigingen gevormd door een of meer van deze lichamen of een of meer van deze publiekrechtelijke instellingen&quot;. En onder een publiekrechtelijke instelling verstaat men &quot; iedere instelling die a) is opgericht met het specifieke doel te voorzien in behoeften van algemeen belang die niet van industri�le of commerci�le aard zijn, en b) rechtspersoonlijkheid heeft, en c) waarvan hetzij de activiteiten in hoofdzaak door de staat of zijn territoriale lichamen of andere publiekrechtelijke instellingen worden gefinancierd, hetzij het beheer is onderworpen aan toezicht door deze laatste, hetzij de leden van het bestuursorgaan, het leidinggevend orgaan of het toezichthoudend orgaan voor meer dan de helft door de staat, zijn territoriale lichamen of andere publiekrechtelijke instellingen zijn aangewezen.&quot;."
+						modelElement="EAID_EE2955AC_4702_48ab_A672_F8020377A11C" />
+					<tag name="definition-nl"
+						value="Een overheid, een parastatale, of een organisatie die publieke diensten aanbiedt die door een overheid worden verzorgd, uitbesteed of gesubsidieerd"
+						modelElement="EAID_EE2955AC_4702_48ab_A672_F8020377A11C" />
+					<tag name="label-nl" value="Publieke Organisatie"
+						modelElement="EAID_EE2955AC_4702_48ab_A672_F8020377A11C" />
+					<tag name="uri" value="http://data.europa.eu/m8g/PublicOrganisation"
+						modelElement="EAID_EE2955AC_4702_48ab_A672_F8020377A11C" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_EE2955AC_4702_48ab_A672_F8020377A11C" xmi:type="uml:Class"
+				name="PubliekeOrganisatie">
+				<model package="EAPK_1CD0475F_CDD5_4c5a_A278_67789EBCF918" />
+				<tags>
+					<tag name="ap-definition-nl"
+						value="Een Organisatie die volgens een wettelijk kader behoort tot de publieke sector,ongeacht het bestuursniveau waarop dat kader van kracht is.#NOTES# "
+						modelElement="EAID_EE2955AC_4702_48ab_A672_F8020377A11C" />
+					<tag name="ap-usageNote-nl"
+						value="NOTE#NOTES#De overheids- en semioverheidsorganisaties die tot men zo tot de publieke sector kan rekenen worden in Europese richtlijn 2003/98/EG &quot;openbaar lichaam&quot; genoemd en gedefinieerd als: &quot;de staat, zijn territoriale lichamen, publiekrechtelijke instellingen, en verenigingen gevormd door een of meer van deze lichamen of een of meer van deze publiekrechtelijke instellingen&quot;. En onder een publiekrechtelijke instelling verstaat men &quot; iedere instelling die a) is opgericht met het specifieke doel te voorzien in behoeften van algemeen belang die niet van industri�le of commerci�le aard zijn, en b) rechtspersoonlijkheid heeft, en c) waarvan hetzij de activiteiten in hoofdzaak door de staat of zijn territoriale lichamen of andere publiekrechtelijke instellingen worden gefinancierd, hetzij het beheer is onderworpen aan toezicht door deze laatste, hetzij de leden van het bestuursorgaan, het leidinggevend orgaan of het toezichthoudend orgaan voor meer dan de helft door de staat, zijn territoriale lichamen of andere publiekrechtelijke instellingen zijn aangewezen.&quot;."
+						modelElement="EAID_EE2955AC_4702_48ab_A672_F8020377A11C" />
+					<tag name="definition-nl"
+						value="Een overheid, een parastatale, of een organisatie die publieke diensten aanbiedt die door een overheid worden verzorgd, uitbesteed of gesubsidieerd"
+						modelElement="EAID_EE2955AC_4702_48ab_A672_F8020377A11C" />
+					<tag name="label-nl" value="Publieke Organisatie"
+						modelElement="EAID_EE2955AC_4702_48ab_A672_F8020377A11C" />
+					<tag name="uri" value="http://data.europa.eu/m8g/PublicOrganisation"
+						modelElement="EAID_EE2955AC_4702_48ab_A672_F8020377A11C" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_EE2955AC_4702_48ab_A672_F8020377A11C" xmi:type="uml:Class"
+				name="PubliekeOrganisatie">
+				<model package="EAPK_1CD0475F_CDD5_4c5a_A278_67789EBCF918" />
+				<tags>
+					<tag name="ap-definition-nl"
+						value="Een Organisatie die volgens een wettelijk kader behoort tot de publieke sector,ongeacht het bestuursniveau waarop dat kader van kracht is.#NOTES# "
+						modelElement="EAID_EE2955AC_4702_48ab_A672_F8020377A11C" />
+					<tag name="ap-usageNote-nl"
+						value="NOTE#NOTES#De overheids- en semioverheidsorganisaties die tot men zo tot de publieke sector kan rekenen worden in Europese richtlijn 2003/98/EG &quot;openbaar lichaam&quot; genoemd en gedefinieerd als: &quot;de staat, zijn territoriale lichamen, publiekrechtelijke instellingen, en verenigingen gevormd door een of meer van deze lichamen of een of meer van deze publiekrechtelijke instellingen&quot;. En onder een publiekrechtelijke instelling verstaat men &quot; iedere instelling die a) is opgericht met het specifieke doel te voorzien in behoeften van algemeen belang die niet van industri�le of commerci�le aard zijn, en b) rechtspersoonlijkheid heeft, en c) waarvan hetzij de activiteiten in hoofdzaak door de staat of zijn territoriale lichamen of andere publiekrechtelijke instellingen worden gefinancierd, hetzij het beheer is onderworpen aan toezicht door deze laatste, hetzij de leden van het bestuursorgaan, het leidinggevend orgaan of het toezichthoudend orgaan voor meer dan de helft door de staat, zijn territoriale lichamen of andere publiekrechtelijke instellingen zijn aangewezen.&quot;."
+						modelElement="EAID_EE2955AC_4702_48ab_A672_F8020377A11C" />
+					<tag name="definition-nl"
+						value="Een overheid, een parastatale, of een organisatie die publieke diensten aanbiedt die door een overheid worden verzorgd, uitbesteed of gesubsidieerd"
+						modelElement="EAID_EE2955AC_4702_48ab_A672_F8020377A11C" />
+					<tag name="label-nl" value="Publieke Organisatie"
+						modelElement="EAID_EE2955AC_4702_48ab_A672_F8020377A11C" />
+					<tag name="uri" value="http://data.europa.eu/m8g/PublicOrganisation"
+						modelElement="EAID_EE2955AC_4702_48ab_A672_F8020377A11C" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_EE2955AC_4702_48ab_A672_F8020377A11C" xmi:type="uml:Class"
+				name="PubliekeOrganisatie">
+				<model package="EAPK_1CD0475F_CDD5_4c5a_A278_67789EBCF918" />
+				<tags>
+					<tag name="ap-definition-nl"
+						value="Een Organisatie die volgens een wettelijk kader behoort tot de publieke sector,ongeacht het bestuursniveau waarop dat kader van kracht is.#NOTES# "
+						modelElement="EAID_EE2955AC_4702_48ab_A672_F8020377A11C" />
+					<tag name="ap-usageNote-nl"
+						value="NOTE#NOTES#De overheids- en semioverheidsorganisaties die tot men zo tot de publieke sector kan rekenen worden in Europese richtlijn 2003/98/EG &quot;openbaar lichaam&quot; genoemd en gedefinieerd als: &quot;de staat, zijn territoriale lichamen, publiekrechtelijke instellingen, en verenigingen gevormd door een of meer van deze lichamen of een of meer van deze publiekrechtelijke instellingen&quot;. En onder een publiekrechtelijke instelling verstaat men &quot; iedere instelling die a) is opgericht met het specifieke doel te voorzien in behoeften van algemeen belang die niet van industri�le of commerci�le aard zijn, en b) rechtspersoonlijkheid heeft, en c) waarvan hetzij de activiteiten in hoofdzaak door de staat of zijn territoriale lichamen of andere publiekrechtelijke instellingen worden gefinancierd, hetzij het beheer is onderworpen aan toezicht door deze laatste, hetzij de leden van het bestuursorgaan, het leidinggevend orgaan of het toezichthoudend orgaan voor meer dan de helft door de staat, zijn territoriale lichamen of andere publiekrechtelijke instellingen zijn aangewezen.&quot;."
+						modelElement="EAID_EE2955AC_4702_48ab_A672_F8020377A11C" />
+					<tag name="definition-nl"
+						value="Een overheid, een parastatale, of een organisatie die publieke diensten aanbiedt die door een overheid worden verzorgd, uitbesteed of gesubsidieerd"
+						modelElement="EAID_EE2955AC_4702_48ab_A672_F8020377A11C" />
+					<tag name="label-nl" value="Publieke Organisatie"
+						modelElement="EAID_EE2955AC_4702_48ab_A672_F8020377A11C" />
+					<tag name="uri" value="http://data.europa.eu/m8g/PublicOrganisation"
+						modelElement="EAID_EE2955AC_4702_48ab_A672_F8020377A11C" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_EE2955AC_4702_48ab_A672_F8020377A11C" xmi:type="uml:Class"
+				name="PubliekeOrganisatie">
+				<model package="EAPK_1CD0475F_CDD5_4c5a_A278_67789EBCF918" />
+				<tags>
+					<tag name="ap-definition-nl"
+						value="Een Organisatie die volgens een wettelijk kader behoort tot de publieke sector,ongeacht het bestuursniveau waarop dat kader van kracht is.#NOTES# "
+						modelElement="EAID_EE2955AC_4702_48ab_A672_F8020377A11C" />
+					<tag name="ap-usageNote-nl"
+						value="NOTE#NOTES#De overheids- en semioverheidsorganisaties die tot men zo tot de publieke sector kan rekenen worden in Europese richtlijn 2003/98/EG &quot;openbaar lichaam&quot; genoemd en gedefinieerd als: &quot;de staat, zijn territoriale lichamen, publiekrechtelijke instellingen, en verenigingen gevormd door een of meer van deze lichamen of een of meer van deze publiekrechtelijke instellingen&quot;. En onder een publiekrechtelijke instelling verstaat men &quot; iedere instelling die a) is opgericht met het specifieke doel te voorzien in behoeften van algemeen belang die niet van industri�le of commerci�le aard zijn, en b) rechtspersoonlijkheid heeft, en c) waarvan hetzij de activiteiten in hoofdzaak door de staat of zijn territoriale lichamen of andere publiekrechtelijke instellingen worden gefinancierd, hetzij het beheer is onderworpen aan toezicht door deze laatste, hetzij de leden van het bestuursorgaan, het leidinggevend orgaan of het toezichthoudend orgaan voor meer dan de helft door de staat, zijn territoriale lichamen of andere publiekrechtelijke instellingen zijn aangewezen.&quot;."
+						modelElement="EAID_EE2955AC_4702_48ab_A672_F8020377A11C" />
+					<tag name="definition-nl"
+						value="Een overheid, een parastatale, of een organisatie die publieke diensten aanbiedt die door een overheid worden verzorgd, uitbesteed of gesubsidieerd"
+						modelElement="EAID_EE2955AC_4702_48ab_A672_F8020377A11C" />
+					<tag name="label-nl" value="Publieke Organisatie"
+						modelElement="EAID_EE2955AC_4702_48ab_A672_F8020377A11C" />
+					<tag name="uri" value="http://data.europa.eu/m8g/PublicOrganisation"
+						modelElement="EAID_EE2955AC_4702_48ab_A672_F8020377A11C" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_EE2955AC_4702_48ab_A672_F8020377A11C" xmi:type="uml:Class"
+				name="PubliekeOrganisatie">
+				<model package="EAPK_1CD0475F_CDD5_4c5a_A278_67789EBCF918" />
+				<tags>
+					<tag name="ap-definition-nl"
+						value="Een Organisatie die volgens een wettelijk kader behoort tot de publieke sector,ongeacht het bestuursniveau waarop dat kader van kracht is.#NOTES# "
+						modelElement="EAID_EE2955AC_4702_48ab_A672_F8020377A11C" />
+					<tag name="ap-usageNote-nl"
+						value="NOTE#NOTES#De overheids- en semioverheidsorganisaties die tot men zo tot de publieke sector kan rekenen worden in Europese richtlijn 2003/98/EG &quot;openbaar lichaam&quot; genoemd en gedefinieerd als: &quot;de staat, zijn territoriale lichamen, publiekrechtelijke instellingen, en verenigingen gevormd door een of meer van deze lichamen of een of meer van deze publiekrechtelijke instellingen&quot;. En onder een publiekrechtelijke instelling verstaat men &quot; iedere instelling die a) is opgericht met het specifieke doel te voorzien in behoeften van algemeen belang die niet van industri�le of commerci�le aard zijn, en b) rechtspersoonlijkheid heeft, en c) waarvan hetzij de activiteiten in hoofdzaak door de staat of zijn territoriale lichamen of andere publiekrechtelijke instellingen worden gefinancierd, hetzij het beheer is onderworpen aan toezicht door deze laatste, hetzij de leden van het bestuursorgaan, het leidinggevend orgaan of het toezichthoudend orgaan voor meer dan de helft door de staat, zijn territoriale lichamen of andere publiekrechtelijke instellingen zijn aangewezen.&quot;."
+						modelElement="EAID_EE2955AC_4702_48ab_A672_F8020377A11C" />
+					<tag name="definition-nl"
+						value="Een overheid, een parastatale, of een organisatie die publieke diensten aanbiedt die door een overheid worden verzorgd, uitbesteed of gesubsidieerd"
+						modelElement="EAID_EE2955AC_4702_48ab_A672_F8020377A11C" />
+					<tag name="label-nl" value="Publieke Organisatie"
+						modelElement="EAID_EE2955AC_4702_48ab_A672_F8020377A11C" />
+					<tag name="uri" value="http://data.europa.eu/m8g/PublicOrganisation"
+						modelElement="EAID_EE2955AC_4702_48ab_A672_F8020377A11C" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_EE2955AC_4702_48ab_A672_F8020377A11C" xmi:type="uml:Class"
+				name="PubliekeOrganisatie">
+				<model package="EAPK_1CD0475F_CDD5_4c5a_A278_67789EBCF918" />
+				<tags>
+					<tag name="ap-definition-nl"
+						value="Een Organisatie die volgens een wettelijk kader behoort tot de publieke sector,ongeacht het bestuursniveau waarop dat kader van kracht is.#NOTES# "
+						modelElement="EAID_EE2955AC_4702_48ab_A672_F8020377A11C" />
+					<tag name="ap-usageNote-nl"
+						value="NOTE#NOTES#De overheids- en semioverheidsorganisaties die tot men zo tot de publieke sector kan rekenen worden in Europese richtlijn 2003/98/EG &quot;openbaar lichaam&quot; genoemd en gedefinieerd als: &quot;de staat, zijn territoriale lichamen, publiekrechtelijke instellingen, en verenigingen gevormd door een of meer van deze lichamen of een of meer van deze publiekrechtelijke instellingen&quot;. En onder een publiekrechtelijke instelling verstaat men &quot; iedere instelling die a) is opgericht met het specifieke doel te voorzien in behoeften van algemeen belang die niet van industri�le of commerci�le aard zijn, en b) rechtspersoonlijkheid heeft, en c) waarvan hetzij de activiteiten in hoofdzaak door de staat of zijn territoriale lichamen of andere publiekrechtelijke instellingen worden gefinancierd, hetzij het beheer is onderworpen aan toezicht door deze laatste, hetzij de leden van het bestuursorgaan, het leidinggevend orgaan of het toezichthoudend orgaan voor meer dan de helft door de staat, zijn territoriale lichamen of andere publiekrechtelijke instellingen zijn aangewezen.&quot;."
+						modelElement="EAID_EE2955AC_4702_48ab_A672_F8020377A11C" />
+					<tag name="definition-nl"
+						value="Een overheid, een parastatale, of een organisatie die publieke diensten aanbiedt die door een overheid worden verzorgd, uitbesteed of gesubsidieerd"
+						modelElement="EAID_EE2955AC_4702_48ab_A672_F8020377A11C" />
+					<tag name="label-nl" value="Publieke Organisatie"
+						modelElement="EAID_EE2955AC_4702_48ab_A672_F8020377A11C" />
+					<tag name="uri" value="http://data.europa.eu/m8g/PublicOrganisation"
+						modelElement="EAID_EE2955AC_4702_48ab_A672_F8020377A11C" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_EE2955AC_4702_48ab_A672_F8020377A11C" xmi:type="uml:Class"
+				name="PubliekeOrganisatie">
+				<model package="EAPK_1CD0475F_CDD5_4c5a_A278_67789EBCF918" />
+				<tags>
+					<tag name="ap-definition-nl"
+						value="Een Organisatie die volgens een wettelijk kader behoort tot de publieke sector,ongeacht het bestuursniveau waarop dat kader van kracht is.#NOTES# "
+						modelElement="EAID_EE2955AC_4702_48ab_A672_F8020377A11C" />
+					<tag name="ap-usageNote-nl"
+						value="NOTE#NOTES#De overheids- en semioverheidsorganisaties die tot men zo tot de publieke sector kan rekenen worden in Europese richtlijn 2003/98/EG &quot;openbaar lichaam&quot; genoemd en gedefinieerd als: &quot;de staat, zijn territoriale lichamen, publiekrechtelijke instellingen, en verenigingen gevormd door een of meer van deze lichamen of een of meer van deze publiekrechtelijke instellingen&quot;. En onder een publiekrechtelijke instelling verstaat men &quot; iedere instelling die a) is opgericht met het specifieke doel te voorzien in behoeften van algemeen belang die niet van industri�le of commerci�le aard zijn, en b) rechtspersoonlijkheid heeft, en c) waarvan hetzij de activiteiten in hoofdzaak door de staat of zijn territoriale lichamen of andere publiekrechtelijke instellingen worden gefinancierd, hetzij het beheer is onderworpen aan toezicht door deze laatste, hetzij de leden van het bestuursorgaan, het leidinggevend orgaan of het toezichthoudend orgaan voor meer dan de helft door de staat, zijn territoriale lichamen of andere publiekrechtelijke instellingen zijn aangewezen.&quot;."
+						modelElement="EAID_EE2955AC_4702_48ab_A672_F8020377A11C" />
+					<tag name="definition-nl"
+						value="Een overheid, een parastatale, of een organisatie die publieke diensten aanbiedt die door een overheid worden verzorgd, uitbesteed of gesubsidieerd"
+						modelElement="EAID_EE2955AC_4702_48ab_A672_F8020377A11C" />
+					<tag name="label-nl" value="Publieke Organisatie"
+						modelElement="EAID_EE2955AC_4702_48ab_A672_F8020377A11C" />
+					<tag name="uri" value="http://data.europa.eu/m8g/PublicOrganisation"
+						modelElement="EAID_EE2955AC_4702_48ab_A672_F8020377A11C" />
+				</tags>
+			</element>
+			<element xmi:idref="EAPK_6A467D12_6EA7_4afd_9FEC_BE530C46DB8F" xmi:type="uml:Package"
+				name="OSLO-Persoon">
+				<model package2="EAPK_6A467D12_6EA7_4afd_9FEC_BE530C46DB8F" />
+				<tags />
+			</element>
+			<element xmi:idref="EAID_B23DDB57_742A_4fc0_826A_F7B6FBF90797" xmi:type="uml:Class"
+				name="Persoon">
+				<model package="EAPK_6A467D12_6EA7_4afd_9FEC_BE530C46DB8F" />
+				<tags>
+					<tag name="ap-definition-nl" value="Natuurlijk persoon.#NOTES# "
+						modelElement="EAID_B23DDB57_742A_4fc0_826A_F7B6FBF90797" />
+					<tag name="ap-usageNote-nl"
+						value="NOTE#NOTES#In de rechtspraak betreft het een persoon (in de wettelijke betekenis, ttz met eigen rechtspersoonlijkheid) van de menselijke soort, ttz een fysiek persoon. Tegenhanger is de rechtspersoon, een juridische constructie die een private of publieke organisatie dezelfde rechtspersoonlijkheid geeft als een natuurlijk persoon (kan bv ook schulden hebben, contracten afsluiten, aangeklaagd worden etc)."
+						modelElement="EAID_B23DDB57_742A_4fc0_826A_F7B6FBF90797" />
+					<tag name="definition-nl"
+						value="Een mens (individu) die in het recht als rechtssubject is erkend en daarmee drager is van wettelijke rechten en plichten."
+						modelElement="EAID_B23DDB57_742A_4fc0_826A_F7B6FBF90797" />
+					<tag name="label-nl" value="Persoon"
+						modelElement="EAID_B23DDB57_742A_4fc0_826A_F7B6FBF90797" />
+					<tag name="uri" value="http://www.w3.org/ns/person#Person"
+						modelElement="EAID_B23DDB57_742A_4fc0_826A_F7B6FBF90797" />
+				</tags>
+			</element>
+			<element xmi:idref="EAPK_0D37B308_BB49_4b68_91D3_6082A6D2A373" xmi:type="uml:Package"
+				name="Dummy">
+				<model package2="EAPK_0D37B308_BB49_4b68_91D3_6082A6D2A373" />
+				<tags />
+			</element>
+			<element xmi:idref="EAID_6B582158_6A15_4650_8AD0_A9319718C60B" xmi:type="uml:Class"
+				name="PublicatieExpressie">
+				<model package="EAPK_0D37B308_BB49_4b68_91D3_6082A6D2A373" />
+				<tags>
+					<tag name="label-nl" value="Publicatie expressie"
+						modelElement="EAID_6B582158_6A15_4650_8AD0_A9319718C60B" />
+				</tags>
+			</element>
+			<element xmi:idref="EAPK_5D62B23D_C021_40d4_BA63_7BD90258B834" xmi:type="uml:Package"
+				name="OSLO-Generiek">
+				<model package2="EAPK_5D62B23D_C021_40d4_BA63_7BD90258B834" />
+				<tags />
+			</element>
+			<element xmi:idref="EAID_F032CEA0_9693_4adf_8B4D_EEC99C1F4D07" xmi:type="uml:Class"
+				name="Agent">
+				<model package="EAPK_5D62B23D_C021_40d4_BA63_7BD90258B834" />
+				<tags>
+					<tag name="ap-definition-nl"
+						value="Iemand die of iets dat kan handelen of een effect kan teweeg brengen.#NOTES# "
+						modelElement="EAID_F032CEA0_9693_4adf_8B4D_EEC99C1F4D07" />
+					<tag name="label-nl" value="Agent"
+						modelElement="EAID_F032CEA0_9693_4adf_8B4D_EEC99C1F4D07" />
+					<tag name="uri" value="http://purl.org/dc/terms/Agent"
+						modelElement="EAID_F032CEA0_9693_4adf_8B4D_EEC99C1F4D07" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_382AF0E0_08CC_4ca7_9EF6_B8C9B3EC13F1" xmi:type="uml:Class"
+				name="Document">
+				<model package="EAPK_5D62B23D_C021_40d4_BA63_7BD90258B834" />
+				<tags>
+					<tag name="ap-definition-nl"
+						value="Een origineel werk in de brede zin (een verslag,een opname,een boek...)."
+						modelElement="EAID_382AF0E0_08CC_4ca7_9EF6_B8C9B3EC13F1" />
+					<tag name="label-nl" value="Document"
+						modelElement="EAID_382AF0E0_08CC_4ca7_9EF6_B8C9B3EC13F1" />
+					<tag name="uri" value="http://xmlns.com/foaf/0.1/Document"
+						modelElement="EAID_382AF0E0_08CC_4ca7_9EF6_B8C9B3EC13F1" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" xmi:type="uml:Class"
+				name="Plaats">
+				<model package="EAPK_5D62B23D_C021_40d4_BA63_7BD90258B834" />
+				<tags>
+					<tag name="ap-defition-nl" value="Een ruimtelijk gebied of benoemde plaats."
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+					<tag name="ap-label-nl" value="Plaats"
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+					<tag name="definition-nl" value="Een ruimtelijk gebied of benoemde plaats."
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+					<tag name="label-nl" value="Locatie"
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+					<tag name="uri" value="http://purl.org/dc/terms/Location"
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" xmi:type="uml:Class"
+				name="Plaats">
+				<model package="EAPK_5D62B23D_C021_40d4_BA63_7BD90258B834" />
+				<tags>
+					<tag name="ap-defition-nl" value="Een ruimtelijk gebied of benoemde plaats."
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+					<tag name="ap-label-nl" value="Plaats"
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+					<tag name="definition-nl" value="Een ruimtelijk gebied of benoemde plaats."
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+					<tag name="label-nl" value="Locatie"
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+					<tag name="uri" value="http://purl.org/dc/terms/Location"
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" xmi:type="uml:Class"
+				name="Plaats">
+				<model package="EAPK_5D62B23D_C021_40d4_BA63_7BD90258B834" />
+				<tags>
+					<tag name="ap-defition-nl" value="Een ruimtelijk gebied of benoemde plaats."
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+					<tag name="ap-label-nl" value="Plaats"
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+					<tag name="definition-nl" value="Een ruimtelijk gebied of benoemde plaats."
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+					<tag name="label-nl" value="Locatie"
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+					<tag name="uri" value="http://purl.org/dc/terms/Location"
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" xmi:type="uml:Class"
+				name="Plaats">
+				<model package="EAPK_5D62B23D_C021_40d4_BA63_7BD90258B834" />
+				<tags>
+					<tag name="ap-defition-nl" value="Een ruimtelijk gebied of benoemde plaats."
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+					<tag name="ap-label-nl" value="Plaats"
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+					<tag name="definition-nl" value="Een ruimtelijk gebied of benoemde plaats."
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+					<tag name="label-nl" value="Locatie"
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+					<tag name="uri" value="http://purl.org/dc/terms/Location"
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" xmi:type="uml:Class"
+				name="Plaats">
+				<model package="EAPK_5D62B23D_C021_40d4_BA63_7BD90258B834" />
+				<tags>
+					<tag name="ap-defition-nl" value="Een ruimtelijk gebied of benoemde plaats."
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+					<tag name="ap-label-nl" value="Plaats"
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+					<tag name="definition-nl" value="Een ruimtelijk gebied of benoemde plaats."
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+					<tag name="label-nl" value="Locatie"
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+					<tag name="uri" value="http://purl.org/dc/terms/Location"
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" xmi:type="uml:Class"
+				name="Plaats">
+				<model package="EAPK_5D62B23D_C021_40d4_BA63_7BD90258B834" />
+				<tags>
+					<tag name="ap-defition-nl" value="Een ruimtelijk gebied of benoemde plaats."
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+					<tag name="ap-label-nl" value="Plaats"
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+					<tag name="definition-nl" value="Een ruimtelijk gebied of benoemde plaats."
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+					<tag name="label-nl" value="Locatie"
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+					<tag name="uri" value="http://purl.org/dc/terms/Location"
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" xmi:type="uml:Class"
+				name="Plaats">
+				<model package="EAPK_5D62B23D_C021_40d4_BA63_7BD90258B834" />
+				<tags>
+					<tag name="ap-defition-nl" value="Een ruimtelijk gebied of benoemde plaats."
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+					<tag name="ap-label-nl" value="Plaats"
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+					<tag name="definition-nl" value="Een ruimtelijk gebied of benoemde plaats."
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+					<tag name="label-nl" value="Locatie"
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+					<tag name="uri" value="http://purl.org/dc/terms/Location"
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" xmi:type="uml:Class"
+				name="Plaats">
+				<model package="EAPK_5D62B23D_C021_40d4_BA63_7BD90258B834" />
+				<tags>
+					<tag name="ap-defition-nl" value="Een ruimtelijk gebied of benoemde plaats."
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+					<tag name="ap-label-nl" value="Plaats"
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+					<tag name="definition-nl" value="Een ruimtelijk gebied of benoemde plaats."
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+					<tag name="label-nl" value="Locatie"
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+					<tag name="uri" value="http://purl.org/dc/terms/Location"
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" xmi:type="uml:Class"
+				name="Plaats">
+				<model package="EAPK_5D62B23D_C021_40d4_BA63_7BD90258B834" />
+				<tags>
+					<tag name="ap-defition-nl" value="Een ruimtelijk gebied of benoemde plaats."
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+					<tag name="ap-label-nl" value="Plaats"
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+					<tag name="definition-nl" value="Een ruimtelijk gebied of benoemde plaats."
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+					<tag name="label-nl" value="Locatie"
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+					<tag name="uri" value="http://purl.org/dc/terms/Location"
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" xmi:type="uml:Class"
+				name="Plaats">
+				<model package="EAPK_5D62B23D_C021_40d4_BA63_7BD90258B834" />
+				<tags>
+					<tag name="ap-defition-nl" value="Een ruimtelijk gebied of benoemde plaats."
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+					<tag name="ap-label-nl" value="Plaats"
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+					<tag name="definition-nl" value="Een ruimtelijk gebied of benoemde plaats."
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+					<tag name="label-nl" value="Locatie"
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+					<tag name="uri" value="http://purl.org/dc/terms/Location"
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" xmi:type="uml:Class"
+				name="Plaats">
+				<model package="EAPK_5D62B23D_C021_40d4_BA63_7BD90258B834" />
+				<tags>
+					<tag name="ap-defition-nl" value="Een ruimtelijk gebied of benoemde plaats."
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+					<tag name="ap-label-nl" value="Plaats"
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+					<tag name="definition-nl" value="Een ruimtelijk gebied of benoemde plaats."
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+					<tag name="label-nl" value="Locatie"
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+					<tag name="uri" value="http://purl.org/dc/terms/Location"
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" xmi:type="uml:Class"
+				name="Plaats">
+				<model package="EAPK_5D62B23D_C021_40d4_BA63_7BD90258B834" />
+				<tags>
+					<tag name="ap-defition-nl" value="Een ruimtelijk gebied of benoemde plaats."
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+					<tag name="ap-label-nl" value="Plaats"
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+					<tag name="definition-nl" value="Een ruimtelijk gebied of benoemde plaats."
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+					<tag name="label-nl" value="Locatie"
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+					<tag name="uri" value="http://purl.org/dc/terms/Location"
+						modelElement="EAID_4FB49DAC_5BE0_4b08_9442_2305E20B2209" />
+				</tags>
+			</element>
+			<element xmi:idref="EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035" xmi:type="uml:Package"
+				name="OSLO-Publicaties">
+				<model package2="EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035" />
+				<tags>
+					<tag name="baseURI" value="https://data.vlaanderen.be/ns/campagne/publicatie#"
+						modelElement="EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_F9D409C3_AADE_4772_A440_C9C5DA9577A5" xmi:type="uml:Class"
+				name="Advertentie">
+				<model package="EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035" />
+				<tags>
+					<tag name="definition-nl"
+						value="Een promotiemiddel die bedoeld is de lezer ervan te verleiden tot een bepaalde actie"
+						modelElement="EAID_F9D409C3_AADE_4772_A440_C9C5DA9577A5" />
+					<tag name="label-nl" value="Advertentie"
+						modelElement="EAID_F9D409C3_AADE_4772_A440_C9C5DA9577A5" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_7BBE73EB_C2C2_43a6_95D7_A808936477E0" xmi:type="uml:Class"
+				name="Adverteren">
+				<model package="EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035" />
+				<tags>
+					<tag name="definition-nl" value="Het publiceren van een advertentie"
+						modelElement="EAID_7BBE73EB_C2C2_43a6_95D7_A808936477E0" />
+					<tag name="label-nl" value="Advertentie event"
+						modelElement="EAID_7BBE73EB_C2C2_43a6_95D7_A808936477E0" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_028B5CCB_DB8B_4e6c_9469_380880E15BB0" xmi:type="uml:Class"
+				name="Campagne">
+				<model package="EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035" />
+				<tags>
+					<tag name="definition-nl"
+						value="Een afgebakende set activiteiten met als doelstelling iets aan te prijzen of af te keuren"
+						modelElement="EAID_028B5CCB_DB8B_4e6c_9469_380880E15BB0" />
+					<tag name="label-nl" value="Campagne"
+						modelElement="EAID_028B5CCB_DB8B_4e6c_9469_380880E15BB0" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_20F1E6D6_9543_4cdf_9E1D_51917D268C49" xmi:type="uml:Class"
+				name="CampagneComponent">
+				<model package="EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035" />
+				<tags>
+					<tag name="definition-nl" value="Een onderdeel van een campagne"
+						modelElement="EAID_20F1E6D6_9543_4cdf_9E1D_51917D268C49" />
+					<tag name="label-nl" value="Campagne component"
+						modelElement="EAID_20F1E6D6_9543_4cdf_9E1D_51917D268C49" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_3CCC52DF_C2E1_4112_B242_75C01050A2E6" xmi:type="uml:Class"
+				name="DirectMarketing">
+				<model package="EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035" />
+				<tags>
+					<tag name="definition-nl"
+						value="Direct marketing is directe communicatie met individuele consumenten met als doel een antwoord te krijgen"
+						modelElement="EAID_3CCC52DF_C2E1_4112_B242_75C01050A2E6" />
+					<tag name="label-nl" value="Direct marketing"
+						modelElement="EAID_3CCC52DF_C2E1_4112_B242_75C01050A2E6" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_9958260D_BED0_427f_A222_F55B137F2405" xmi:type="uml:Class"
+				name="Distributie">
+				<model package="EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035" />
+				<tags>
+					<tag name="label-nl" value="Distributie"
+						modelElement="EAID_9958260D_BED0_427f_A222_F55B137F2405" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_71E407C6_296A_4f5f_A4FE_ADCB2FA16F53" xmi:type="uml:Class"
+				name="Document">
+				<model package="EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035" />
+				<tags />
+			</element>
+			<element xmi:idref="EAID_7715E23E_D3D9_4e48_8231_64BEE57C0596" xmi:type="uml:Class"
+				name="Audio">
+				<model package="EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035" />
+				<tags>
+					<tag name="definition-nl" value="Geluid"
+						modelElement="EAID_7715E23E_D3D9_4e48_8231_64BEE57C0596" />
+					<tag name="label-nl" value="Audio"
+						modelElement="EAID_7715E23E_D3D9_4e48_8231_64BEE57C0596" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_4DC02084_021D_443f_8BF2_9E45966D1251" xmi:type="uml:Class"
+				name="Beeld">
+				<model package="EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035" />
+				<tags>
+					<tag name="definition-nl" value="Beeld"
+						modelElement="EAID_4DC02084_021D_443f_8BF2_9E45966D1251" />
+					<tag name="label-nl" value="Beeld"
+						modelElement="EAID_4DC02084_021D_443f_8BF2_9E45966D1251" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_EA397639_9E37_4eb3_9778_39EE139E4A33" xmi:type="uml:Class"
+				name="Tekst">
+				<model package="EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035" />
+				<tags>
+					<tag name="definition-nl"
+						value="Een reeks letters of symbolen die in een communicatieve situatie als een geheel wordt ervaren"
+						modelElement="EAID_EA397639_9E37_4eb3_9778_39EE139E4A33" />
+					<tag name="label-nl" value="Tekst"
+						modelElement="EAID_EA397639_9E37_4eb3_9778_39EE139E4A33" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_84966F63_688B_4e5c_AD92_4A822E2F0DCC" xmi:type="uml:Class"
+				name="Drager">
+				<model package="EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035" />
+				<tags>
+					<tag name="label-nl" value="Drager"
+						modelElement="EAID_84966F63_688B_4e5c_AD92_4A822E2F0DCC" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_BBAEDAC0_EECD_4d81_90A4_B16002C6CADA" xmi:type="uml:Class"
+				name="ExpressieCreatie">
+				<model package="EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035" />
+				<tags />
+			</element>
+			<element xmi:idref="EAID_EC97C496_4616_45a7_9792_64757DB7E1E6" xmi:type="uml:Class"
+				name="Impact">
+				<model package="EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035" />
+				<tags>
+					<tag name="label-nl" value="Impact"
+						modelElement="EAID_EC97C496_4616_45a7_9792_64757DB7E1E6" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_7D78D8D6_3CDD_40c6_8337_0756CAB0C9C7" xmi:type="uml:Class"
+				name="Marketing">
+				<model package="EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035" />
+				<tags>
+					<tag name="label-nl" value="Marketing"
+						modelElement="EAID_7D78D8D6_3CDD_40c6_8337_0756CAB0C9C7" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_4A25B588_9F20_4009_BF3C_B3607EE6FDFC" xmi:type="uml:Class"
+				name="Materi�leKopie">
+				<model package="EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035" />
+				<tags>
+					<tag name="label-nl" value="Materi�le kopie"
+						modelElement="EAID_4A25B588_9F20_4009_BF3C_B3607EE6FDFC" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_4A1B577A_3A11_47c4_93A2_69F104255F04" xmi:type="uml:Class"
+				name="Procedure">
+				<model package="EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035" />
+				<tags>
+					<tag name="definition-nl"
+						value="Een vastgelegde manier van handelingen uitvoeren"
+						modelElement="EAID_4A1B577A_3A11_47c4_93A2_69F104255F04" />
+					<tag name="label-nl" value="Procedure"
+						modelElement="EAID_4A1B577A_3A11_47c4_93A2_69F104255F04" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_784DE001_FDF6_4fe9_9027_19C7482F70EE" xmi:type="uml:Class"
+				name="Product">
+				<model package="EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035" />
+				<tags>
+					<tag name="label-nl" value="Product"
+						modelElement="EAID_784DE001_FDF6_4fe9_9027_19C7482F70EE" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_17879136_2785_47e1_A3B7_B9550451EDDC" xmi:type="uml:Class"
+				name="Productie">
+				<model package="EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035" />
+				<tags />
+			</element>
+			<element xmi:idref="EAID_0D43C1D6_321C_482d_B369_BF5D4FDC8282" xmi:type="uml:Class"
+				name="Publicatiekanaal">
+				<model package="EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035" />
+				<tags>
+					<tag name="label-nl" value="Publicatiekanaal"
+						modelElement="EAID_0D43C1D6_321C_482d_B369_BF5D4FDC8282" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_C69260AD_BA81_45e1_A446_01FCB57FFDE0" xmi:type="uml:Class"
+				name="PublicatieTool">
+				<model package="EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035" />
+				<tags>
+					<tag name="label-nl" value="Publicatie tool"
+						modelElement="EAID_C69260AD_BA81_45e1_A446_01FCB57FFDE0" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_7D2AFF97_DD71_489a_840E_E2C72C832882" xmi:type="uml:Class"
+				name="PublicRelations">
+				<model package="EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035" />
+				<tags>
+					<tag name="definition-nl"
+						value="Public relations is de communicatie die als doel heeft om een goeie relatie op te bouwen met het clienteel van een organis.atie"
+						modelElement="EAID_7D2AFF97_DD71_489a_840E_E2C72C832882" />
+					<tag name="label-nl" value="Public relations"
+						modelElement="EAID_7D2AFF97_DD71_489a_840E_E2C72C832882" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3" xmi:type="uml:Class"
+				name="VerkoopPromotie">
+				<model package="EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035" />
+				<tags>
+					<tag name="definition-nl"
+						value="Verkoop promotie is een communicatie om de aankoop van een product of dienst te stimuleren"
+						modelElement="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3" />
+					<tag name="label-nl" value="Verkoop promotie"
+						modelElement="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3" xmi:type="uml:Class"
+				name="VerkoopPromotie">
+				<model package="EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035" />
+				<tags>
+					<tag name="definition-nl"
+						value="Verkoop promotie is een communicatie om de aankoop van een product of dienst te stimuleren"
+						modelElement="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3" />
+					<tag name="label-nl" value="Verkoop promotie"
+						modelElement="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3" xmi:type="uml:Class"
+				name="VerkoopPromotie">
+				<model package="EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035" />
+				<tags>
+					<tag name="definition-nl"
+						value="Verkoop promotie is een communicatie om de aankoop van een product of dienst te stimuleren"
+						modelElement="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3" />
+					<tag name="label-nl" value="Verkoop promotie"
+						modelElement="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3" xmi:type="uml:Class"
+				name="VerkoopPromotie">
+				<model package="EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035" />
+				<tags>
+					<tag name="definition-nl"
+						value="Verkoop promotie is een communicatie om de aankoop van een product of dienst te stimuleren"
+						modelElement="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3" />
+					<tag name="label-nl" value="Verkoop promotie"
+						modelElement="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3" xmi:type="uml:Class"
+				name="VerkoopPromotie">
+				<model package="EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035" />
+				<tags>
+					<tag name="definition-nl"
+						value="Verkoop promotie is een communicatie om de aankoop van een product of dienst te stimuleren"
+						modelElement="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3" />
+					<tag name="label-nl" value="Verkoop promotie"
+						modelElement="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3" xmi:type="uml:Class"
+				name="VerkoopPromotie">
+				<model package="EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035" />
+				<tags>
+					<tag name="definition-nl"
+						value="Verkoop promotie is een communicatie om de aankoop van een product of dienst te stimuleren"
+						modelElement="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3" />
+					<tag name="label-nl" value="Verkoop promotie"
+						modelElement="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3" xmi:type="uml:Class"
+				name="VerkoopPromotie">
+				<model package="EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035" />
+				<tags>
+					<tag name="definition-nl"
+						value="Verkoop promotie is een communicatie om de aankoop van een product of dienst te stimuleren"
+						modelElement="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3" />
+					<tag name="label-nl" value="Verkoop promotie"
+						modelElement="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3" xmi:type="uml:Class"
+				name="VerkoopPromotie">
+				<model package="EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035" />
+				<tags>
+					<tag name="definition-nl"
+						value="Verkoop promotie is een communicatie om de aankoop van een product of dienst te stimuleren"
+						modelElement="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3" />
+					<tag name="label-nl" value="Verkoop promotie"
+						modelElement="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3" xmi:type="uml:Class"
+				name="VerkoopPromotie">
+				<model package="EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035" />
+				<tags>
+					<tag name="definition-nl"
+						value="Verkoop promotie is een communicatie om de aankoop van een product of dienst te stimuleren"
+						modelElement="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3" />
+					<tag name="label-nl" value="Verkoop promotie"
+						modelElement="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3" xmi:type="uml:Class"
+				name="VerkoopPromotie">
+				<model package="EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035" />
+				<tags>
+					<tag name="definition-nl"
+						value="Verkoop promotie is een communicatie om de aankoop van een product of dienst te stimuleren"
+						modelElement="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3" />
+					<tag name="label-nl" value="Verkoop promotie"
+						modelElement="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3" xmi:type="uml:Class"
+				name="VerkoopPromotie">
+				<model package="EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035" />
+				<tags>
+					<tag name="definition-nl"
+						value="Verkoop promotie is een communicatie om de aankoop van een product of dienst te stimuleren"
+						modelElement="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3" />
+					<tag name="label-nl" value="Verkoop promotie"
+						modelElement="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3" xmi:type="uml:Class"
+				name="VerkoopPromotie">
+				<model package="EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035" />
+				<tags>
+					<tag name="definition-nl"
+						value="Verkoop promotie is een communicatie om de aankoop van een product of dienst te stimuleren"
+						modelElement="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3" />
+					<tag name="label-nl" value="Verkoop promotie"
+						modelElement="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3" />
+				</tags>
+			</element>
+			<element xmi:idref="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3" xmi:type="uml:Class"
+				name="VerkoopPromotie">
+				<model package="EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035" />
+				<tags>
+					<tag name="definition-nl"
+						value="Verkoop promotie is een communicatie om de aankoop van een product of dienst te stimuleren"
+						modelElement="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3" />
+					<tag name="label-nl" value="Verkoop promotie"
+						modelElement="EAID_599D0912_B013_4f25_A56F_4BFCF2745EF3" />
+				</tags>
+			</element>
+		</elements>
+	</xmi:Extension>
+</xmi:XMI>

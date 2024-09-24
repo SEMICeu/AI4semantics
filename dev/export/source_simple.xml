@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="windows-1252"?>
+<xmi:XMI xmi:version="2.1" xmlns:uml="http://schema.omg.org/spec/UML/2.1" xmlns:xmi="http://schema.omg.org/spec/XMI/2.1" xmlns:thecustomprofile="http://www.sparxsystems.com/profiles/thecustomprofile/1.0">
+	<xmi:Documentation exporter="Enterprise Architect" exporterVersion="6.5"/>
+	<uml:Model xmi:type="uml:Model" name="EA_Model" visibility="public">
+		<packagedElement xmi:type="uml:Package" xmi:id="EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035" name="OSLO-Publicaties" visibility="public">
+			<packagedElement xmi:type="uml:Class" name="Advertentie" visibility="public"/>
+			<packagedElement xmi:type="uml:Class" name="Adverteren" visibility="public">
+				<generalization xmi:type="uml:Generalization" xmi:id="EAID_9744CBE6_DC6E_4d7d_9508_B778899C40B6" general="EAID_20F1E6D6_9543_4cdf_9E1D_51917D268C49"/>
+			</packagedElement>
+		</packagedElement>
+	</uml:Model>
+	<xmi:Extension extender="Enterprise Architect" extenderID="6.5">
+		<elements>
+			<element xmi:idref="EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035" xmi:type="uml:Package" name="OSLO-Publicaties" scope="public">
+				<model package2="EAID_D71421E9_DE4C_4e75_A6B1_075519BD1035" package="EAPK_431D1194_CDAB_4bc0_9AA3_DE2BF88317EA" tpos="0" ea_localid="8" ea_eleType="package"/>
+				<properties isSpecification="false" sType="Package" nType="0" scope="public"/>
+				<project author="ascheldema002" version="1.0" phase="1.0" created="2023-01-17 16:49:31" modified="2023-01-13 09:52:07" complexity="1" status="Proposed"/>
+				<code gentype="Java"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags>
+					<tag xmi:id="EAID_62A6BC03_8E3F_482d_A758_4BDB9678CEA4" name="baseURI" value="https://data.vlaanderen.be/ns/campagne/publicatie#" modelElement="EAID_D71421E9_DE4C_4e75_A6B1_075519BD1035"/>
+				</tags>
+				<xrefs/>
+				<extendedProperties tagged="0" package_name="Model"/>
+				<packageproperties version="1.0" tpos="0"/>
+				<paths/>
+				<times created="2023-01-17 16:49:31" modified="2024-04-05 11:06:48" lastloaddate="2023-01-17 16:49:31" lastsavedate="2023-01-17 16:49:31"/>
+				<flags iscontrolled="FALSE" isprotected="FALSE" batchsave="0" batchload="0" usedtd="FALSE" logxml="FALSE"/>
+			</element>
+			<element xmi:type="uml:Class" name="Advertentie" scope="public">
+				<model package="EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035" tpos="0" ea_localid="146" ea_eleType="element"/>
+				<properties isSpecification="false" sType="Class" nType="0" scope="public" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
+				<project author="thijsge" version="1.0" phase="1.0" created="2023-01-17 16:49:31" modified="2024-04-05 11:06:48" complexity="1" status="Proposed"/>
+				<code gentype="Java"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags>
+					<tag xmi:id="EAID_08FDE0AF_BB11_42e5_9910_EB1A20A5932C" name="definition-nl" value="Een promotiemiddel die bedoeld is de lezer ervan te verleiden tot een bepaalde actie" modelElement="EAID_F9D409C3_AADE_4772_A440_C9C5DA9577A5"/>
+					<tag xmi:id="EAID_A2C4B24B_97E4_4116_A731_9B011225DFFA" name="label-nl" value="Advertentie" modelElement="EAID_F9D409C3_AADE_4772_A440_C9C5DA9577A5"/>
+				</tags>
+				<xrefs/>
+				<extendedProperties tagged="0" package_name="OSLO-Publicaties"/>
+			</element>
+			<element xmi:type="uml:Class" name="Adverteren" scope="public">
+				<model package="EAPK_D71421E9_DE4C_4e75_A6B1_075519BD1035" tpos="0" ea_localid="147" ea_eleType="element"/>
+				<properties isSpecification="false" sType="Class" nType="0" scope="public" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
+				<project author="thijsge" version="1.0" phase="1.0" created="2023-01-17 16:49:31" modified="2024-04-05 11:06:48" complexity="1" status="Proposed"/>
+				<code product_name="Java" gentype="Java"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags>
+					<tag name="definition-nl" value="Het publiceren van een advertentie" modelElement="EAID_7BBE73EB_C2C2_43a6_95D7_A808936477E0"/>
+					<tag name="label-nl" value="Advertentie event" modelElement="EAID_7BBE73EB_C2C2_43a6_95D7_A808936477E0"/>
+				</tags>
+				<xrefs/>
+				<extendedProperties tagged="0" package_name="OSLO-Publicaties"/>
+				<links>
+					<Generalization xmi:id="EAID_9744CBE6_DC6E_4d7d_9508_B778899C40B6" start="EAID_7BBE73EB_C2C2_43a6_95D7_A808936477E0" end="EAID_20F1E6D6_9543_4cdf_9E1D_51917D268C49"/>
+				</links>
+			</element>
+		</elements>
+	</xmi:Extension>
+</xmi:XMI>
